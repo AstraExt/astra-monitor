@@ -1,0 +1,2451 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Lju
+# This file is distributed under the same license as the Astra Monitor package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Astra Monitor\n"
+"Report-Msgid-Bugs-To: https://github.com/AstraExt/astra-monitor/issues\n"
+"PO-Revision-Date: 2026-12-06 00:00+0100\n"
+"Last-Translator: Swedish translation contributors\n"
+"Language-Team: Swedish\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/processor/processorMenu.js:38 src/prefs/processors.js:194
+msgid "CPU"
+msgstr "CPU"
+
+#: src/processor/processorMenu.js:59 src/processor/processorMenu.js:62
+msgid "Loading CPU info..."
+msgstr "Laddar CPU-information..."
+
+#: src/processor/processorMenu.js:113
+msgid "CPU info"
+msgstr "CPU-information"
+
+#: src/processor/processorMenu.js:193 src/memory/memoryMenu.js:51
+#: src/memory/memoryMenu.js:373 src/gpu/gpuMenuComponent.js:305
+#: src/gpu/gpuMenuComponent.js:1234
+msgid "Total:"
+msgstr "Total:"
+
+#: src/processor/processorMenu.js:201
+msgid "User:"
+msgstr "Användare:"
+
+#: src/processor/processorMenu.js:209
+msgid "System:"
+msgstr "System:"
+
+#: src/processor/processorMenu.js:238
+msgid "CPU Category Usage Raw Info"
+msgstr "Rådata om CPU-kategoriernas användning"
+
+#: src/processor/processorMenu.js:240
+msgid "User"
+msgstr "Användare"
+
+#: src/processor/processorMenu.js:247
+msgid "Nice"
+msgstr "Prioritet (nice)"
+
+#: src/processor/processorMenu.js:254
+msgid "System"
+msgstr "System"
+
+#: src/processor/processorMenu.js:261
+msgid "Idle"
+msgstr "Inaktiv"
+
+#: src/processor/processorMenu.js:268
+msgid "I/O wait"
+msgstr "Väntan på I/O"
+
+#: src/processor/processorMenu.js:275
+msgid "IRQ"
+msgstr "IRQ"
+
+#: src/processor/processorMenu.js:282
+msgid "Soft IRQ"
+msgstr "Mjukvaruavbrott (soft IRQ)"
+
+#: src/processor/processorMenu.js:289
+msgid "Steal"
+msgstr "Stulen CPU-tid"
+
+#: src/processor/processorMenu.js:378
+msgid "CPU Cores Usage Info"
+msgstr "Användningsinformation för CPU-kärnor"
+
+#: src/processor/processorMenu.js:422
+msgid "GHz"
+msgstr "GHz"
+
+#: src/processor/processorMenu.js:437 src/processor/processorMenu.js:478
+#: src/storage/storageMenu.js:123 src/storage/storageMenu.js:243
+#: src/storage/storageMenu.js:1206 src/storage/storageMenu.js:1207
+#: src/storage/storageMenu.js:1216 src/storage/storageMenu.js:1217
+#: src/memory/memoryMenu.js:249 src/memory/memoryMenu.js:296
+msgid "Top processes"
+msgstr "Processer som använder mest"
+
+#: src/processor/processorMenu.js:511
+msgid "Load average"
+msgstr "Genomsnittlig belastning"
+
+#: src/processor/processorMenu.js:534
+msgctxt "short for 1 minute"
+msgid "1m"
+msgstr "1m"
+
+#: src/processor/processorMenu.js:554
+msgctxt "short for 5 minutes"
+msgid "5m"
+msgstr "5m"
+
+#: src/processor/processorMenu.js:574
+msgctxt "short for 15 minutes"
+msgid "15m"
+msgstr "15m"
+
+#: src/processor/processorMenu.js:630
+msgid "System uptime"
+msgstr "Systemets drifttid"
+
+#: src/processor/processorMenu.js:786
+msgid "Offline"
+msgstr "Frånkopplad"
+
+#: src/processor/processorGraph.js:86 src/network/networkGraph.js:95
+#: src/storage/storageGraph.js:95 src/memory/memoryGraph.js:86
+#: src/gpu/gpuActivityGraph.js:83 src/gpu/gpuMemoryGraph.js:83
+#, javascript-format
+msgid "%d min ago"
+msgid_plural "%d mins ago"
+msgstr[0] "%d minut sedan"
+msgstr[1] "%d minuter sedan"
+
+#: src/processor/processorGraph.js:89 src/network/networkGraph.js:98
+#: src/storage/storageGraph.js:98 src/memory/memoryGraph.js:89
+#: src/gpu/gpuActivityGraph.js:86 src/gpu/gpuMemoryGraph.js:86
+msgid "now"
+msgstr "nu"
+
+#: src/prefs/sensors.js:41 src/prefs/sensors.js:54 src/prefs/sensors.js:67
+#: src/prefs/sensors.js:82 src/prefs/sensors.js:112
+#: src/sensors/sensorsMenu.js:51 src/gpu/gpuMenuComponent.js:400
+#: src/gpu/gpuMenuComponent.js:1362 prefs.js:389
+msgid "Sensors"
+msgstr "Sensorer"
+
+#: src/prefs/sensors.js:80 src/prefs/memory.js:80 src/prefs/storage.js:82
+#: src/prefs/network.js:82 src/prefs/gpu.js:81 src/prefs/gpu.js:83
+#: src/prefs/processors.js:80 src/prefs/processors.js:82 prefs.js:232
+#: prefs.js:267 prefs.js:294 prefs.js:329 prefs.js:364 prefs.js:399
+msgid "General"
+msgstr "Allmänt"
+
+#: src/prefs/sensors.js:83 src/prefs/sensors.js:154 src/prefs/sensors.js:166
+#: src/prefs/memory.js:83 src/prefs/storage.js:85 src/prefs/network.js:85
+#: src/prefs/gpu.js:85 src/prefs/processors.js:83
+msgid "Show"
+msgstr "Visa"
+
+#: src/prefs/sensors.js:84 src/prefs/memory.js:84 src/prefs/storage.js:86
+#: src/prefs/network.js:86 src/prefs/gpu.js:93 src/prefs/processors.js:84
+msgid "Update frequency (seconds)"
+msgstr "Uppdateringsfrekvens (sekunder)"
+
+#: src/prefs/sensors.js:86
+msgctxt "Celsius unit measure choice"
+msgid "Celsius"
+msgstr "Celsius"
+
+#: src/prefs/sensors.js:87
+msgctxt "Fahrenheit unit measure choice"
+msgid "Fahrenheit"
+msgstr "Fahrenheit"
+
+#: src/prefs/sensors.js:89
+msgid "Temperature Unit"
+msgstr "Temperaturenhet"
+
+#: src/prefs/sensors.js:90
+msgid "Ignored Sensors"
+msgstr "Ignorerade sensorer"
+
+#: src/prefs/sensors.js:92
+msgid "Ignored Sensors Regex"
+msgstr "Reguljärt uttryck för ignorerade sensorer"
+
+#: src/prefs/sensors.js:93
+msgid "Completely ignore sensors matching this regex"
+msgstr "Ignorera sensorer som matchar det här reguljära uttrycket helt"
+
+#: src/prefs/sensors.js:97
+msgid "Ignored Sensors Category Regex"
+msgstr "Reguljärt uttryck för sensorkategorier som ska ignoreras"
+
+#: src/prefs/sensors.js:98
+msgid "Categories are like \"Package\", \"Core\", \"Edge\", etc."
+msgstr "Kategorier kan till exempel vara ”Package”, ”Core” och ”Edge”."
+
+#: src/prefs/sensors.js:102
+msgid "Ignored Sensors Attribute Regex"
+msgstr "Reguljärt uttryck för sensorattribut som ska ignoreras"
+
+#: src/prefs/sensors.js:103
+msgid "Attributes are like \"Alarm\", \"Min\", \"Max\", \"Crit\", etc."
+msgstr "Attribut kan till exempel vara ”Alarm”, ”Min”, ”Max” och ”Crit”."
+
+#: src/prefs/sensors.js:106 src/prefs/memory.js:105 src/prefs/storage.js:198
+#: src/prefs/network.js:159 src/prefs/processors.js:85
+msgid "Data Sources"
+msgstr "Datakällor"
+
+#: src/prefs/sensors.js:108 src/prefs/memory.js:107 src/prefs/memory.js:113
+#: src/prefs/storage.js:200 src/prefs/storage.js:206 src/prefs/storage.js:211
+#: src/prefs/network.js:161 src/prefs/network.js:167 src/prefs/network.js:182
+#: src/prefs/processors.js:87 src/prefs/processors.js:93
+#: src/prefs/processors.js:99 src/prefs/processors.js:105
+msgid "Auto"
+msgstr "Automatiskt"
+
+#: src/prefs/sensors.js:118 src/prefs/sensors.js:120 src/prefs/memory.js:123
+#: src/prefs/memory.js:125 src/prefs/storage.js:220 src/prefs/storage.js:222
+#: src/prefs/network.js:192 src/prefs/gpu.js:188 src/prefs/gpu.js:190
+#: src/prefs/processors.js:114 src/prefs/processors.js:116 prefs.js:240
+#: prefs.js:275 prefs.js:302 prefs.js:337 prefs.js:372 prefs.js:407
+msgid "Header"
+msgstr "Rubrik"
+
+#: src/prefs/sensors.js:121 src/prefs/memory.js:126 src/prefs/storage.js:223
+#: src/prefs/network.js:195 src/prefs/gpu.js:191 src/prefs/processors.js:117
+msgid "Indicators Order"
+msgstr "Indikatorernas ordning"
+
+#: src/prefs/sensors.js:124 src/prefs/memory.js:129 src/prefs/storage.js:226
+#: src/prefs/network.js:198 src/prefs/gpu.js:194 src/prefs/processors.js:120
+msgid "Icon"
+msgstr "Ikon"
+
+#: src/prefs/sensors.js:125 src/prefs/memory.js:130 src/prefs/storage.js:227
+#: src/prefs/network.js:199 src/prefs/gpu.js:195 src/prefs/processors.js:121
+msgid "Show Icon"
+msgstr "Visa ikon"
+
+#: src/prefs/sensors.js:127 src/prefs/memory.js:132 src/prefs/storage.js:229
+#: src/prefs/network.js:201 src/prefs/gpu.js:197 src/prefs/processors.js:123
+msgid "Icon Name"
+msgstr "Ikonnamn"
+
+#: src/prefs/sensors.js:128
+msgid "Set icon name (ie: 'temperature-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'temperature-symbolic')"
+
+#: src/prefs/sensors.js:130 src/prefs/memory.js:135 src/prefs/storage.js:232
+#: src/prefs/network.js:204 src/prefs/visualization.js:171
+#: src/prefs/visualization.js:178 src/prefs/gpu.js:200
+#: src/prefs/processors.js:126
+msgid "Set to empty to disable icon override"
+msgstr "Lämna tomt för att inaktivera anpassat ikonnamn"
+
+#: src/prefs/sensors.js:133 src/prefs/memory.js:138 src/prefs/storage.js:235
+#: src/prefs/network.js:207 src/prefs/gpu.js:203 src/prefs/processors.js:129
+msgid "Icon Color"
+msgstr "Ikonfärg"
+
+#: src/prefs/sensors.js:134 src/prefs/memory.js:139 src/prefs/storage.js:236
+#: src/prefs/network.js:208 src/prefs/gpu.js:204 src/prefs/processors.js:130
+msgid "Icon Alert Color"
+msgstr "Ikonens varningsfärg"
+
+#: src/prefs/sensors.js:136 src/prefs/memory.js:141 src/prefs/storage.js:238
+#: src/prefs/network.js:210 src/prefs/gpu.js:206 src/prefs/processors.js:132
+msgid "Icon Size"
+msgstr "Ikonstorlek"
+
+#: src/prefs/sensors.js:137 src/prefs/memory.js:142 src/prefs/storage.js:239
+#: src/prefs/network.js:211 src/prefs/visualization.js:132
+#: src/prefs/visualization.js:140 src/prefs/visualization.js:148
+#: src/prefs/gpu.js:207 src/prefs/processors.js:133
+msgid "Experimental feature: may require to disable/enable the extension."
+msgstr "Experimentell funktion: kan kräva att inaktivera/aktivera tillägget."
+
+#: src/prefs/sensors.js:142 src/prefs/gpu.js:96
+msgid "None"
+msgstr "Ingen"
+
+#: src/prefs/sensors.js:153
+msgid "Sensor 1"
+msgstr "Sensor 1"
+
+#: src/prefs/sensors.js:156 src/prefs/sensors.js:173 src/prefs/sensors.js:187
+#: src/prefs/sensors.js:203 src/prefs/sensors.js:219 src/prefs/sensors.js:235
+#: src/prefs/sensors.js:251
+msgid "Source"
+msgstr "Källa"
+
+#: src/prefs/sensors.js:161 src/prefs/sensors.js:178 src/prefs/sensors.js:197
+#: src/prefs/sensors.js:213 src/prefs/sensors.js:229 src/prefs/sensors.js:245
+#: src/prefs/sensors.js:261
+msgid "Value Digits"
+msgstr "Antal decimaler"
+
+#: src/prefs/sensors.js:162 src/prefs/sensors.js:179 src/prefs/sensors.js:198
+#: src/prefs/sensors.js:214 src/prefs/sensors.js:230 src/prefs/sensors.js:246
+#: src/prefs/sensors.js:262
+msgid "Set -1 to auto. Number of digits after the decimal point."
+msgstr "Ange −1 för automatiskt val. Antal siffror efter decimaltecknet."
+
+#: src/prefs/sensors.js:165
+msgid "Sensor 2"
+msgstr "Sensor 2"
+
+#: src/prefs/sensors.js:168 src/prefs/storage.js:298 src/prefs/network.js:244
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: src/prefs/sensors.js:169 src/prefs/storage.js:299 src/prefs/network.js:245
+msgid "Horizontal"
+msgstr "Horisontell"
+
+#: src/prefs/sensors.js:171
+msgid "Sensor 2 Layout"
+msgstr "Sensor 2 Layout"
+
+#: src/prefs/sensors.js:183 src/prefs/memory.js:192 src/prefs/storage.js:305
+#: src/prefs/network.js:251 src/prefs/gpu.js:256 src/prefs/processors.js:182
+msgid "Tooltip"
+msgstr "Verktygstips"
+
+#: src/prefs/sensors.js:184 src/prefs/memory.js:193 src/prefs/storage.js:306
+#: src/prefs/network.js:252 src/prefs/gpu.js:257 src/prefs/processors.js:183
+msgid "Show Tooltip"
+msgstr "Visa verktygstips"
+
+#: src/prefs/sensors.js:185
+msgid "Tooltip Sensor 1"
+msgstr "Sensor 1 i verktygstipset"
+
+#: src/prefs/sensors.js:192 src/prefs/sensors.js:208 src/prefs/sensors.js:224
+#: src/prefs/sensors.js:240 src/prefs/sensors.js:256
+msgid "Short Name"
+msgstr "Kort namn"
+
+#: src/prefs/sensors.js:193 src/prefs/sensors.js:209 src/prefs/sensors.js:225
+#: src/prefs/sensors.js:241 src/prefs/sensors.js:257
+msgid "Short name to display in the tooltip."
+msgstr "Kort namn att visa i verktygstipset."
+
+#: src/prefs/sensors.js:201
+msgid "Tooltip Sensor 2"
+msgstr "Sensor 2 i verktygstipset"
+
+#: src/prefs/sensors.js:217
+msgid "Tooltip Sensor 3"
+msgstr "Sensor 3 i verktygstipset"
+
+#: src/prefs/sensors.js:233
+msgid "Tooltip Sensor 4"
+msgstr "Sensor 4 i verktygstipset"
+
+#: src/prefs/sensors.js:249
+msgid "Tooltip Sensor 5"
+msgstr "Sensor 5 i verktygstipset"
+
+#: src/prefs/sensors.js:270 src/prefs/memory.js:202 src/prefs/memory.js:204
+#: src/prefs/storage.js:316 src/prefs/storage.js:318 src/prefs/network.js:259
+#: src/prefs/network.js:274 src/prefs/gpu.js:266 src/prefs/processors.js:191
+#: src/prefs/processors.js:193 prefs.js:248 prefs.js:310 prefs.js:345
+#: prefs.js:380
+msgid "Menu"
+msgstr "Meny"
+
+#: src/prefs/sensors.js:275 src/prefs/gpu.js:271
+msgid "Empty for now"
+msgstr "Tomt för tillfället"
+
+#: src/prefs/utility.js:36 src/prefs/utility.js:49 src/prefs/utility.js:52
+#: prefs.js:423
+msgid "Utility"
+msgstr "Verktyg"
+
+#: src/prefs/utility.js:54 src/prefs/utility.js:58
+msgid "Export Settings"
+msgstr "Exportinställningar"
+
+#: src/prefs/utility.js:55
+msgid "Warning: this will export all profiles."
+msgstr "Varning: detta kommer att exportera alla profiler."
+
+#: src/prefs/utility.js:69
+msgid "Save"
+msgstr "Spara"
+
+#: src/prefs/utility.js:70 src/prefs/utility.js:103
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: src/prefs/utility.js:88 src/prefs/utility.js:92
+msgid "Import Settings"
+msgstr "Importera inställningar"
+
+#: src/prefs/utility.js:89
+msgid "Warning: this will overwrite all profiles."
+msgstr "Varning: detta kommer att skriva över alla profiler."
+
+#: src/prefs/utility.js:102
+msgid "Open"
+msgstr "Öppna"
+
+#: src/prefs/utility.js:128 src/prefs/utility.js:132
+msgid "Reset Settings"
+msgstr "Återställ inställningar"
+
+#: src/prefs/utility.js:129
+msgid "Warning: this will reset all profiles."
+msgstr "Varning: detta kommer att återställa alla profiler."
+
+#: src/prefs/utility.js:133
+msgid "Are you sure you want to reset all preferences?"
+msgstr "Är du säker på att du vill återställa alla inställningar?"
+
+#: src/prefs/utility.js:148
+msgid "Debug Mode"
+msgstr "Felsökningsläge"
+
+#: src/prefs/utility.js:149
+msgid ""
+"Warning: may affect performance, use only if you know what you are doing."
+msgstr "Varning: kan påverka prestandan, använd endast om du vet vad du gör."
+
+#: src/prefs/utility.js:152
+msgid "Subprocess"
+msgstr "Delprocess"
+
+#: src/prefs/utility.js:154
+msgid "Legacy Subprocess"
+msgstr "Äldre underprocess"
+
+#: src/prefs/utility.js:155
+msgid ""
+"Use the legacy subprocess backend instead of posix_spawn().\n"
+"Enable only if you experience issues with the preferred posix_spawn() backend."
+msgstr ""
+"Använd den äldre underprocessmotorn i stället för posix_spawn().\n"
+"Aktivera bara om du får problem med den rekommenderade posix_spawn()-motorn."
+
+#: src/prefs/utility.js:159
+msgid "Experimental Features"
+msgstr "Experimentella funktioner"
+
+#: src/prefs/memory.js:41 src/prefs/memory.js:54 src/prefs/memory.js:67
+#: src/prefs/memory.js:82 src/prefs/memory.js:205 src/memory/memoryMenu.js:35
+#: prefs.js:284
+msgid "Memory"
+msgstr "Minne"
+
+#: src/prefs/memory.js:86
+msgid "kB (as kiB)"
+msgstr "kB (som kiB)"
+
+#: src/prefs/memory.js:87
+msgid "kB (as KB)"
+msgstr "kB (som KB)"
+
+#: src/prefs/memory.js:88
+msgid "kiB"
+msgstr "kiB"
+
+#: src/prefs/memory.js:89
+msgid "KiB"
+msgstr "KiB"
+
+#: src/prefs/memory.js:90
+msgid "KB"
+msgstr "KB"
+
+#: src/prefs/memory.js:91
+msgid "k (as kB)"
+msgstr "k (som kB)"
+
+#: src/prefs/memory.js:92
+msgid "Ki (as Ki)"
+msgstr "Ki (som Ki)"
+
+#: src/prefs/memory.js:94 src/prefs/storage.js:100 src/prefs/network.js:100
+msgid "Data Unit"
+msgstr "Dataenhet"
+
+#: src/prefs/memory.js:98
+msgid "Used = Total - Free - Buffers - Cached"
+msgstr "Använt = totalt − ledigt − buffertar − cache"
+
+#: src/prefs/memory.js:100
+msgid "Used = Total - Free"
+msgstr "Använt = totalt − ledigt"
+
+#: src/prefs/memory.js:101
+msgid "Used = Total - Available"
+msgstr "Använt = totalt − tillgängligt"
+
+#: src/prefs/memory.js:102
+msgid "Used = Active"
+msgstr "Använt = aktivt"
+
+#: src/prefs/memory.js:104
+msgid "Used Memory"
+msgstr "Användt minne"
+
+#: src/prefs/memory.js:111
+msgid "Memory Usage"
+msgstr "Minnesanvändning"
+
+#: src/prefs/memory.js:117 src/prefs/storage.js:209
+#: src/prefs/processors.js:103 src/network/networkMenu.js:164
+#: src/network/networkMenu.js:343 src/gpu/gpuMenuComponent.js:343
+#: src/gpu/gpuMenuComponent.js:1275
+msgid "Top Processes"
+msgstr "Processer som använder mest"
+
+#: src/prefs/memory.js:133
+msgid "Set icon name (ie: 'memory-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'memory-symbolic')"
+
+#: src/prefs/memory.js:146 src/prefs/memory.js:194 src/prefs/storage.js:251
+msgid "Usage Percentage"
+msgstr "Användningsprocent"
+
+#: src/prefs/memory.js:147
+msgid "Show Usage Percentage"
+msgstr "Visa användningsprocent"
+
+#: src/prefs/memory.js:149 src/prefs/memory.js:160 src/prefs/storage.js:254
+#: src/prefs/storage.js:265 src/prefs/gpu.js:215 src/prefs/gpu.js:237
+#: src/prefs/processors.js:141
+msgid "Icon Alert"
+msgstr "Varningsnivå för ikon"
+
+#: src/prefs/memory.js:150
+msgid "Set 0 to disable. Value is percentage of ram usage."
+msgstr "Ange 0 för att inaktivera. Värdet anger andelen RAM som används."
+
+#: src/prefs/memory.js:153 src/prefs/memory.js:195 src/prefs/storage.js:258
+msgid "Usage Value"
+msgstr "Användningsvärde"
+
+#: src/prefs/memory.js:154
+msgid "Show Usage Value"
+msgstr "Visa användningsvärde"
+
+#: src/prefs/memory.js:155 src/prefs/storage.js:260
+msgid "Usage Value Max Number of Figures"
+msgstr "Maximalt antal siffror för användningsvärdet"
+
+#: src/prefs/memory.js:156 src/prefs/memory.js:196 src/prefs/storage.js:261
+msgid "Free Value"
+msgstr "Ledigt utrymme"
+
+#: src/prefs/memory.js:157
+msgid "Show Free Value"
+msgstr "Visa ledigt utrymme"
+
+#: src/prefs/memory.js:158 src/prefs/storage.js:263
+msgid "Free Value Max Number of Figures"
+msgstr "Maximalt antal siffror för ledigt utrymme"
+
+#: src/prefs/memory.js:161
+msgid "Set 0 to disable. Value is free MB of ram."
+msgstr "Ange 0 för att inaktivera. Värdet anger ledigt RAM i MB."
+
+#: src/prefs/memory.js:164 src/prefs/processors.js:153
+msgid "History Graph"
+msgstr "Historikdiagram"
+
+#: src/prefs/memory.js:165 src/prefs/processors.js:154
+msgid "Show History Graph"
+msgstr "Visa historikdiagram"
+
+#: src/prefs/memory.js:167 src/prefs/memory.js:181 src/prefs/storage.js:247
+#: src/prefs/visualization.js:81 src/prefs/gpu.js:222 src/prefs/gpu.js:244
+#: src/prefs/processors.js:156 src/prefs/processors.js:171
+msgid "Main Color"
+msgstr "Huvudfärg"
+
+#: src/prefs/memory.js:168 src/prefs/memory.js:182
+msgid "<b>Used</b> memory color."
+msgstr "<b>Använd</b> minnesfärg."
+
+#: src/prefs/memory.js:171 src/prefs/memory.js:206 src/prefs/processors.js:160
+#: src/prefs/processors.js:196
+msgid "History Graph Breakdown"
+msgstr "Uppdelning av historikdiagram"
+
+#: src/prefs/memory.js:173 src/prefs/memory.js:187
+msgid "Alt Color"
+msgstr "Alt färg"
+
+#: src/prefs/memory.js:174 src/prefs/memory.js:188
+msgid "<b>Allocated <u>unused</u></b> memory color."
+msgstr "<b>Tilldelad <u>oanvänd</u></b> minnesfärg."
+
+#: src/prefs/memory.js:177 src/prefs/gpu.js:226 src/prefs/gpu.js:248
+#: src/prefs/processors.js:166
+msgid "History Graph Width"
+msgstr "Historikdiagrammets bredd"
+
+#: src/prefs/memory.js:178 src/prefs/processors.js:167
+msgid "Realtime Bar"
+msgstr "Realtidsstapel"
+
+#: src/prefs/memory.js:179 src/prefs/processors.js:168
+msgid "Show Realtime Bar"
+msgstr "Visa realtidsfältet"
+
+#: src/prefs/memory.js:185 src/prefs/processors.js:175
+msgid "Realtime Bar Breakdown"
+msgstr "Uppdelning av realtidsstapeln"
+
+#: src/prefs/memory.js:207 src/memory/memoryMenu.js:331
+msgid "Swap"
+msgstr "Växlingsminne"
+
+#: src/prefs/memory.js:209
+msgid "Swap Bar Color"
+msgstr "Färg på växlingsminnesstapeln"
+
+#: src/prefs/memory.js:210
+msgid "Swap bar main color."
+msgstr "Huvudfärg på växlingsminnesstapeln."
+
+#: src/prefs/about.js:32 src/prefs/about.js:45 prefs.js:431
+msgid "About"
+msgstr "Om"
+
+#: src/prefs/about.js:48 src/network/networkMenu.js:962
+msgid "Info"
+msgstr "Info"
+
+#: src/prefs/about.js:57
+msgid "Version"
+msgstr "Version"
+
+#: src/prefs/about.js:58
+msgid "GitHub"
+msgstr "GitHub"
+
+#: src/prefs/about.js:59
+msgid "Changelog"
+msgstr "Ändringslogg"
+
+#: src/prefs/about.js:60
+msgid "Roadmap"
+msgstr "Utvecklingsplan"
+
+#: src/prefs/about.js:61
+msgid "Report a bug or suggest new feature"
+msgstr "Rapportera ett fel eller föreslå en ny funktion"
+
+#: src/prefs/about.js:62
+msgid "GNOME Extensions page"
+msgstr "Sida för GNOME-tillägg"
+
+#: src/prefs/storage.js:43 src/prefs/storage.js:56 src/prefs/storage.js:69
+#: src/prefs/storage.js:84 src/storage/storageMenu.js:40 prefs.js:319
+msgid "Storage"
+msgstr "Lagring"
+
+#: src/prefs/storage.js:88 src/prefs/network.js:88
+msgid "kB/s"
+msgstr "kB/s"
+
+#: src/prefs/storage.js:89 src/prefs/network.js:89
+msgid "KiB/s"
+msgstr "KiB/s"
+
+#: src/prefs/storage.js:90 src/prefs/network.js:90
+msgid "kb/s"
+msgstr "kb/s"
+
+#: src/prefs/storage.js:91 src/prefs/network.js:91
+msgid "Kibit/s"
+msgstr "Kibit/s"
+
+#: src/prefs/storage.js:92 src/prefs/network.js:92
+msgid "kBps"
+msgstr "kBps"
+
+#: src/prefs/storage.js:93 src/prefs/network.js:93
+msgid "KiBps"
+msgstr "KiBps"
+
+#: src/prefs/storage.js:94 src/prefs/network.js:94
+msgid "Kibps"
+msgstr "Kibps"
+
+#: src/prefs/storage.js:95 src/prefs/network.js:95
+msgid "kbps"
+msgstr "kbps"
+
+#: src/prefs/storage.js:96 src/prefs/network.js:96
+msgid "Kibitps"
+msgstr "Kibitps"
+
+#: src/prefs/storage.js:97 src/prefs/network.js:97
+msgid "k (as kB/s)"
+msgstr "k (som kB/s)"
+
+#: src/prefs/storage.js:98 src/prefs/network.js:98
+msgid "Ki (as KiB/s)"
+msgstr "Ki (som KiB/s)"
+
+#: src/prefs/storage.js:129 src/prefs/storage.js:243
+msgid "Main Disk"
+msgstr "Huvuddisk"
+
+#: src/prefs/storage.js:130
+msgid "Ignored Storage Devices"
+msgstr "Ignorerade lagringsenheter"
+
+#: src/prefs/storage.js:132 src/prefs/network.js:103
+msgid "Regex"
+msgstr "Reguljärt uttryck"
+
+#: src/prefs/storage.js:133
+msgid "Devices matching this regex will be ignored."
+msgstr "Enheter som matchar det här reguljära uttrycket ignoreras."
+
+#: src/prefs/storage.js:135 src/prefs/network.js:106
+msgid "Leave empty to disable. Usage example: "
+msgstr "Lämna tomt för att inaktivera. Exempel på användning: "
+
+#: src/prefs/storage.js:147 src/prefs/storage.js:181 src/prefs/network.js:116
+#: src/prefs/network.js:142 src/memory/memoryMenu.js:218
+msgid "Active"
+msgstr "Aktiv"
+
+#: src/prefs/storage.js:147 src/prefs/storage.js:173 src/prefs/network.js:116
+#: src/prefs/network.js:134
+msgid "Ignored"
+msgstr "Ignorerad"
+
+#: src/prefs/storage.js:149
+msgid "Main"
+msgstr "Huvud"
+
+#: src/prefs/storage.js:166
+msgid "Main disk cannot be ignored"
+msgstr "Huvuddisken kan inte ignoreras"
+
+#: src/prefs/storage.js:204
+msgid "Storage Usage"
+msgstr "Lagringsanvändning"
+
+#: src/prefs/storage.js:214
+msgid "Storage IO"
+msgstr "Disk-I/O"
+
+#: src/prefs/storage.js:230
+msgid "Set icon name (ie: 'drive-harddisk-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'drive-harddisk-symbolic')"
+
+#: src/prefs/storage.js:244
+msgid "Usage Bar"
+msgstr "Användningsstapel"
+
+#: src/prefs/storage.js:245
+msgid "Show Main Disk Usage Bar"
+msgstr "Visa stapel för huvuddiskens användning"
+
+#: src/prefs/storage.js:248
+msgid "<b>Used</b> storage color."
+msgstr "<b>Använd</b> lagringsfärg."
+
+#: src/prefs/storage.js:252
+msgid "Show Main Disk Usage Percentage"
+msgstr "Visa huvuddiskens användning i procent"
+
+#: src/prefs/storage.js:255
+msgid "Set 0 to disable. Value is percentage of disk usage."
+msgstr ""
+"Ställ in 0 för att inaktivera. Värdet är procentandelen av diskanvändning."
+
+#: src/prefs/storage.js:259
+msgid "Show Main Disk Usage Value"
+msgstr "Visa huvuddiskens använda utrymme"
+
+#: src/prefs/storage.js:262
+msgid "Show Main Disk Free Value"
+msgstr "Visa huvuddiskens lediga utrymme"
+
+#: src/prefs/storage.js:266
+msgid "Set 0 to disable. Value is free MB of storage."
+msgstr "Ange 0 för att inaktivera. Värdet anger ledigt lagringsutrymme i MB."
+
+#: src/prefs/storage.js:269 src/prefs/network.js:215
+msgid "IO"
+msgstr "I/O"
+
+#: src/prefs/storage.js:270 src/prefs/network.js:216
+msgid "Realtime IO Bar"
+msgstr "Realtidsstapel för I/O"
+
+#: src/prefs/storage.js:271 src/prefs/network.js:217
+msgid "Show Realtime IO Bar"
+msgstr "Visa I/O-stapel i realtid"
+
+#: src/prefs/storage.js:273 src/prefs/storage.js:285 src/prefs/storage.js:321
+msgid "Read Color"
+msgstr "Färg för läsning"
+
+#: src/prefs/storage.js:274
+msgid "<b>Read</b> IO Bar color."
+msgstr "Färg på I/O-fältet för <b>läsning</b>."
+
+#: src/prefs/storage.js:278 src/prefs/storage.js:290 src/prefs/storage.js:326
+msgid "Write Color"
+msgstr "Färg för skrivning"
+
+#: src/prefs/storage.js:279
+msgid "<b>Write</b> IO Bar color."
+msgstr "Färg på I/O-fältet för <b>skrivning</b>."
+
+#: src/prefs/storage.js:282 src/prefs/network.js:228
+msgid "IO History Graph"
+msgstr "Historikdiagram för in-/utdata"
+
+#: src/prefs/storage.js:283 src/prefs/network.js:229
+msgid "Show IO History Graph"
+msgstr "Visa I/O-historikdiagram"
+
+#: src/prefs/storage.js:286
+msgid "<b>Read</b> IO History Graph color."
+msgstr "Färg för <b>läsning</b> i historikdiagrammet för I/O."
+
+#: src/prefs/storage.js:291
+msgid "<b>Write</b> IO History Graph color."
+msgstr "Färg för <b>skrivning</b> i historikdiagrammet för I/O."
+
+#: src/prefs/storage.js:294 src/prefs/network.js:240
+msgid "IO History Graph Width"
+msgstr "Bredd på historikdiagram för in-/utdata"
+
+#: src/prefs/storage.js:295 src/prefs/storage.js:310 src/prefs/network.js:241
+#: src/prefs/network.js:253
+msgid "IO Speed"
+msgstr "In-/utdatahastighet"
+
+#: src/prefs/storage.js:296 src/prefs/network.js:242
+msgid "Show IO Speed"
+msgstr "Visa IO-hastighet"
+
+#: src/prefs/storage.js:301 src/prefs/network.js:247
+msgid "IO Speed Layout"
+msgstr "Layout för in-/utdatahastighet"
+
+#: src/prefs/storage.js:302 src/prefs/network.js:248
+msgid "IO Speed Max Number of Figures"
+msgstr "Maximalt antal siffror för I/O-hastighet"
+
+#: src/prefs/storage.js:303 src/prefs/network.js:249
+msgid "IO Speed Threshold"
+msgstr "Tröskelvärde för in-/utdatahastighet"
+
+#: src/prefs/storage.js:303 src/prefs/network.js:249
+msgid "in kB/s"
+msgstr "i kB/s"
+
+#: src/prefs/storage.js:307
+msgid "Main Disk Usage Percentage"
+msgstr "Huvuddiskanvändning i procent"
+
+#: src/prefs/storage.js:308
+msgid "Main Disk Usage Value"
+msgstr "Huvuddiskanvändningsvärde"
+
+#: src/prefs/storage.js:309
+msgid "Main Disk Free Value"
+msgstr "Huvuddiskens lediga värde"
+
+#: src/prefs/storage.js:319 src/prefs/network.js:275
+msgid "IO Arrows"
+msgstr "I/O-pilar"
+
+#: src/prefs/storage.js:322
+msgid "<b>Read</b> IO arrow color."
+msgstr "<b>Läs</b> IO pilfärg."
+
+#: src/prefs/storage.js:327
+msgid "<b>Write</b> IO arrow color."
+msgstr "<b>Skriv</b> IO pilfärg."
+
+#: src/prefs/storage.js:330 src/storage/storageMenu.js:322
+msgid "Devices"
+msgstr "Enheter"
+
+#: src/prefs/storage.js:332
+msgid "Device Usage Bar Color"
+msgstr "Färg på enhetens användningsstapel"
+
+#: src/prefs/prefsUtils.js:700
+msgid "Move up"
+msgstr "Flytta upp"
+
+#: src/prefs/prefsUtils.js:719
+msgid "Move down"
+msgstr "Flytta ner"
+
+#: src/prefs/profiles.js:36 src/prefs/profiles.js:49
+#: src/profiles/profilesMenu.js:38 prefs.js:189
+msgid "Profiles"
+msgstr "Profiler"
+
+#: src/prefs/profiles.js:62
+msgid "Current profile"
+msgstr "Aktuell profil"
+
+#: src/prefs/profiles.js:98
+msgid "Rename profile"
+msgstr "Byt namn på profil"
+
+#: src/prefs/profiles.js:110
+msgid "Apply"
+msgstr "Verkställ"
+
+#: src/prefs/profiles.js:133
+msgid "Reset profile"
+msgstr "Återställ profil"
+
+#: src/prefs/profiles.js:134
+msgid "Warning: this will reset the current profile to default settings."
+msgstr ""
+"Varning: detta återställer den aktuella profilen till "
+"standardinställningarna."
+
+#: src/prefs/profiles.js:137
+msgid "Reset"
+msgstr "Återställ"
+
+#: src/prefs/profiles.js:147
+msgid "Clone profile"
+msgstr "Klona profil"
+
+#: src/prefs/profiles.js:148
+msgid "Create a copy of the current profile."
+msgstr "Skapa en kopia av den aktuella profilen."
+
+#: src/prefs/profiles.js:151
+msgid "Clone"
+msgstr "Klona"
+
+#: src/prefs/profiles.js:176
+msgid "Delete profile"
+msgstr "Ta bort profil"
+
+#: src/prefs/profiles.js:177
+msgid "Warning: this operation is irreversible."
+msgstr "Varning: denna operation är oåterkallelig."
+
+#: src/prefs/profiles.js:180
+msgid "Delete"
+msgstr "Ta bort"
+
+#: src/prefs/welcome.js:33
+msgid "Welcome"
+msgstr "Välkommen"
+
+#: src/prefs/welcome.js:46 src/prefs/network.js:261
+msgid "Dependencies"
+msgstr "Beroenden"
+
+#: src/prefs/welcome.js:52
+msgid "Cannot access /proc/stat: this extension will not work!"
+msgstr "Kan inte komma åt /proc/stat: detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:57
+msgid "Cannot access /proc/cpuinfo: this extension will not work!"
+msgstr ""
+"Kan inte komma åt /proc/cpuinfo: detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:62
+msgid "Cannot access /proc/meminfo: this extension will not work!"
+msgstr ""
+"Kan inte komma åt /proc/meminfo: detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:67
+msgid "Cannot access /proc/diskstats: this extension will not work!"
+msgstr ""
+"Kan inte komma åt /proc/diskstats: detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:72
+msgid "Cannot access /proc/net/dev: this extension will not work!"
+msgstr ""
+"Kan inte komma åt /proc/net/dev: detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:77
+msgid ""
+"Cannot access /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq: some "
+"features will be disabled!"
+msgstr ""
+"Kan inte komma åt /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq: "
+"vissa funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:82
+msgid "Cannot access 'ps': this extension will not work!"
+msgstr "Kan inte komma åt 'ps': detta tillägg kommer inte att fungera!"
+
+#: src/prefs/welcome.js:87
+msgid "'lscpu' not installed: some features will be disabled!"
+msgstr "'lscpu' inte installerad: vissa funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:92
+msgid "'lspci' not installed: some features will be disabled!"
+msgstr "'lspci' inte installerad: vissa funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:97
+msgid "'lsblk' not installed: some features will be disabled!"
+msgstr "'lsblk' inte installerad: vissa funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:102
+msgid "'NetHogs' not installed: some optional features will be disabled!"
+msgstr ""
+"'NetHogs' inte installerat: vissa valfria funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:107
+msgid "'iproute2' not installed: some features will be disabled!"
+msgstr "'iproute2' inte installerad: vissa funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:112
+msgid ""
+"'iwconfig' and 'iw' not installed: install one of them to enable wireless "
+"network info!"
+msgstr ""
+"'iwconfig' och 'iw' inte installerade: installera en av dem för att aktivera"
+" trådlös nätverksinformation!"
+
+#: src/prefs/welcome.js:117
+msgid "'iotop' not installed: some optional features will be disabled!"
+msgstr ""
+"'iotop' inte installerad: vissa valfria funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:122
+msgid ""
+"AMD GPU detected but 'amdgpu_top' not installed: some optional features will"
+" be disabled!"
+msgstr ""
+"AMD GPU upptäckt men 'amdgpu_top' inte installerad: vissa valfria funktioner"
+" kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:128
+msgid ""
+"NVidia GPU detected but 'nvidia-smi' not installed: some optional features "
+"will be disabled!"
+msgstr ""
+"NVidia GPU upptäckt men 'nvidia-smi' inte installerad: vissa valfria "
+"funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:134
+msgid ""
+"Intel GPU detected but 'intel_gpu_top' not installed: some optional features"
+" will be disabled!"
+msgstr ""
+"Intel GPU upptäckt men 'intel_gpu_top' inte installerad: vissa valfria "
+"funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:140
+msgid ""
+"Intel GPU detected but 'intel_gpu_top' can't access the GPU counters: some "
+"optional features will be disabled!"
+msgstr ""
+"Intel GPU upptäckt men 'intel_gpu_top' kan inte komma åt GPU-räknare: vissa "
+"valfria funktioner kommer att inaktiveras!"
+
+#: src/prefs/welcome.js:147
+msgid "Cannot access /sys/class/hwmon: sensors monitoring will not work!"
+msgstr "Kan inte komma åt /sys/class/hwmon: sensorövervakning fungerar inte!"
+
+#: src/prefs/welcome.js:150
+msgid "Checking GTop dependency..."
+msgstr "Kontrollerar GTop-beroende..."
+
+#: src/prefs/welcome.js:154 src/prefs/welcome.js:164
+msgid ""
+"'GTop' not installed, some optional features will be disabled! For a better "
+"experience and performance, install it from your package manager."
+msgstr ""
+"'GTop' inte installerat, vissa valfria funktioner kommer att inaktiveras! "
+"För en bättre upplevelse och prestanda, installera den från din "
+"pakethanterare."
+
+#: src/prefs/welcome.js:158
+msgid "'GTop' successfully detected and added to Data Sources list."
+msgstr "'GTop' har upptäckts och lagts till i listan över datakällor."
+
+#: src/prefs/welcome.js:177
+msgid "All other dependencies are met!"
+msgstr "Alla andra beroenden är uppfyllda!"
+
+#: src/prefs/welcome.js:184
+msgid "Support Us"
+msgstr "Stöd oss"
+
+#: src/prefs/welcome.js:185
+msgid "Support us on Ko-Fi"
+msgstr "Stöd oss på Ko-Fi"
+
+#: src/prefs/welcome.js:186
+msgid "Buy us a coffee"
+msgstr "Bjud oss på en kaffe"
+
+#: src/prefs/welcome.js:187
+msgid "Become a patron"
+msgstr "Bli stödmedlem"
+
+#: src/prefs/network.js:43 src/prefs/network.js:56 src/prefs/network.js:69
+#: src/prefs/network.js:84 src/network/networkMenu.js:44 prefs.js:354
+msgid "Network"
+msgstr "Nätverk"
+
+#: src/prefs/network.js:101
+msgid "Ignored Network Interfaces"
+msgstr "Ignorerade nätverksgränssnitt"
+
+#: src/prefs/network.js:104
+msgid "Interfaces matching this regex will be ignored."
+msgstr "Gränssnitt som matchar detta regex kommer att ignoreras."
+
+#: src/prefs/network.js:165
+msgid "Network IO"
+msgstr "Nätverks-I/O"
+
+#: src/prefs/network.js:170
+msgid "Network Top Processes"
+msgstr "Processer med högst nätverksanvändning"
+
+#: src/prefs/network.js:172
+msgid "Public IPv4 Address"
+msgstr "Offentlig IPv4-adress"
+
+#: src/prefs/network.js:173 src/prefs/network.js:178
+msgid "Set to empty to disable. Address will be regex matched."
+msgstr ""
+"Ställ in på tom för att inaktivera. Adressen kommer att matchas med regex."
+
+#: src/prefs/network.js:177
+msgid "Public IPv6 Address"
+msgstr "Offentlig IPv6-adress"
+
+#: src/prefs/network.js:186
+msgid "Wireless Info"
+msgstr "Trådlös nätverksinformation"
+
+#: src/prefs/network.js:202
+msgid "Set icon name (ie: 'network-wired-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'network-wired-symbolic')"
+
+#: src/prefs/network.js:219 src/prefs/network.js:231 src/prefs/network.js:277
+msgid "Upload Color"
+msgstr "Färg för uppladdning"
+
+#: src/prefs/network.js:220
+msgid "<b>Upload</b> IO Bar color."
+msgstr "Färg på I/O-fältet för <b>uppladdning</b>."
+
+#: src/prefs/network.js:224 src/prefs/network.js:236 src/prefs/network.js:282
+msgid "Download Color"
+msgstr "Färg för nedladdning"
+
+#: src/prefs/network.js:225
+msgid "<b>Download</b> IO Bar color."
+msgstr "Färg på I/O-fältet för <b>nedladdning</b>."
+
+#: src/prefs/network.js:232
+msgid "<b>Upload</b> IO History Graph color."
+msgstr "Färg för <b>uppladdning</b> i historikdiagrammet för I/O."
+
+#: src/prefs/network.js:237
+msgid "<b>Download</b> IO History Graph color."
+msgstr "Färg för <b>nedladdning</b> i historikdiagrammet för I/O."
+
+#: src/prefs/network.js:263
+msgid ""
+"'NetHogs' not installed or not configured appopriately: you won't be able to"
+" monitor process network activity! Check the documentation for more "
+"information."
+msgstr ""
+"'NetHogs' inte installerad eller inte konfigurerad på rätt sätt: du kommer "
+"inte att kunna övervaka processnätverksaktivitet! Se dokumentationen för mer"
+" information."
+
+#: src/prefs/network.js:278
+msgid "<b>Upload</b> IO arrow color."
+msgstr "<b>Ladda upp</b> IO pilfärg."
+
+#: src/prefs/network.js:283
+msgid "<b>Download</b> IO arrow color."
+msgstr "<b>Ladda ner</b> IO pilfärg."
+
+#: src/prefs/visualization.js:40 src/prefs/visualization.js:53
+#: src/prefs/visualization.js:56 prefs.js:205
+msgid "Visualization"
+msgstr "Visualisering"
+
+#: src/prefs/visualization.js:57
+msgid "Theme"
+msgstr "Tema"
+
+#: src/prefs/visualization.js:59
+msgid "Dark"
+msgstr "Mörkt"
+
+#: src/prefs/visualization.js:60
+msgid "Light"
+msgstr "Ljust"
+
+#: src/prefs/visualization.js:63
+msgid "Shell TOPBAR Theme Style"
+msgstr "Färgtema för GNOME-panelen"
+
+#: src/prefs/visualization.js:64
+msgid ""
+"Set to \"Dark\" or \"Light\" based on your shell TOPBAR theme to improve "
+"readability."
+msgstr ""
+"Välj ”Mörkt” eller ”Ljust” utifrån temat i GNOME-panelen för bättre "
+"läsbarhet."
+
+#: src/prefs/visualization.js:68
+msgid "Top"
+msgstr "Överst"
+
+#: src/prefs/visualization.js:69
+msgid "Bottom"
+msgstr "Nederst"
+
+#: src/prefs/visualization.js:70 src/prefs/visualization.js:105
+msgid "Left"
+msgstr "Vänster"
+
+#: src/prefs/visualization.js:71 src/prefs/visualization.js:107
+msgid "Right"
+msgstr "Höger"
+
+#: src/prefs/visualization.js:74
+msgid "Shell TOPBAR/DASH/PANEL Position"
+msgstr "Position för GNOME-panelen, dashen eller panelen"
+
+#: src/prefs/visualization.js:75
+msgid ""
+"Set this if you moved your shell to another position to improve the layout."
+msgstr ""
+"Ställ in detta om du flyttade ditt skal till en annan position för att "
+"förbättra layouten."
+
+#: src/prefs/visualization.js:77
+msgid "Disable/Enable the extension to apply changes."
+msgstr "Inaktivera/aktivera tillägget för att tillämpa ändringar."
+
+#: src/prefs/visualization.js:82 src/prefs/visualization.js:93
+msgid "This is an utility rather than a setting."
+msgstr "Detta är ett verktyg snarare än en inställning."
+
+#: src/prefs/visualization.js:84
+msgid "Changing this will just replace all main colors."
+msgstr "Att ändra detta kommer bara att ersätta alla huvudfärger."
+
+#: src/prefs/visualization.js:92 src/prefs/processors.js:162
+#: src/prefs/processors.js:177
+msgid "Secondary Color"
+msgstr "Sekundär färg"
+
+#: src/prefs/visualization.js:95
+msgid "Changing this will just replace all secondary colors."
+msgstr "Om du ändrar detta kommer bara att ersätta alla sekundära färger."
+
+#: src/prefs/visualization.js:102
+msgid "Show 0 instead of -"
+msgstr "Visa 0 istället för -"
+
+#: src/prefs/visualization.js:103
+msgid "Panel Box"
+msgstr "Panellåda"
+
+#: src/prefs/visualization.js:106
+msgid "Center"
+msgstr "Mitten"
+
+#: src/prefs/visualization.js:109
+msgid "Position"
+msgstr "Position"
+
+#: src/prefs/visualization.js:110
+msgid "Order"
+msgstr "Ordning"
+
+#: src/prefs/visualization.js:112
+msgid "Left Margin"
+msgstr "Vänster marginal"
+
+#: src/prefs/visualization.js:113 src/prefs/visualization.js:119
+msgid "Experimental feature: may not function properly."
+msgstr "Experimentell funktion: kanske inte fungerar korrekt."
+
+#: src/prefs/visualization.js:118
+msgid "Right Margin"
+msgstr "Höger marginal"
+
+#: src/prefs/visualization.js:123
+msgid "Headers"
+msgstr "Rubriker"
+
+#: src/prefs/visualization.js:125
+msgid "Startup Delay (seconds)"
+msgstr "Startfördröjning (sekunder)"
+
+#: src/prefs/visualization.js:126
+msgid "Increase if the extension is not properly formatted on startup."
+msgstr "Öka om tillägget inte är korrekt formaterat vid start."
+
+#: src/prefs/visualization.js:131
+msgid "Headers Height"
+msgstr "Rubrikernas höjd"
+
+#: src/prefs/visualization.js:134
+msgid "Set between 15 and 80 to enable height override"
+msgstr "Ställ in mellan 15 och 80 för att möjliggöra höjdöverstyrning"
+
+#: src/prefs/visualization.js:139
+msgid "Headers Font"
+msgstr "Rubrikernas teckensnitt"
+
+#: src/prefs/visualization.js:142
+msgid "Set to empty to disable font override"
+msgstr "Ställ in på tom för att inaktivera teckensnittsåsidosättning"
+
+#: src/prefs/visualization.js:147
+msgid "Headers Font Size"
+msgstr "Rubrikernas teckenstorlek"
+
+#: src/prefs/visualization.js:150
+msgid "Set to 0 to disable size override"
+msgstr "Ställ in på 0 för att inaktivera storleksöverstyrning"
+
+#: src/prefs/visualization.js:154
+msgid "Compact Mode"
+msgstr "Kompakt läge"
+
+#: src/prefs/visualization.js:155
+msgid "Enable Compact Mode"
+msgstr "Aktivera kompaktläge"
+
+#: src/prefs/visualization.js:157
+msgid "Click & Hover"
+msgstr "Klick och hovring"
+
+#: src/prefs/visualization.js:158
+msgid "Click"
+msgstr "Klick"
+
+#: src/prefs/visualization.js:159
+msgid "Hover"
+msgstr "Hovra"
+
+#: src/prefs/visualization.js:162
+msgid "Compact Mode Activation"
+msgstr "Aktivering av kompakt läge"
+
+#: src/prefs/visualization.js:163
+msgid "Hover will not work for Panel Box Position \"Center\"."
+msgstr "Hovring fungerar inte när panellådans position är ”Mitten”."
+
+#: src/prefs/visualization.js:166
+msgid "Start Expanded"
+msgstr "Starta expanderad"
+
+#: src/prefs/visualization.js:168
+msgid "Compact Icon Name"
+msgstr "Kompakt ikonnamn"
+
+#: src/prefs/visualization.js:169
+msgid "Set icon name (ie: 'arrow-left-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'arrow-left-symbolic')"
+
+#: src/prefs/visualization.js:175
+msgid "Expanded Icon Name"
+msgstr "Utökat ikonnamn"
+
+#: src/prefs/visualization.js:176
+msgid "Set icon name (ie: 'arrow-right-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'arrow-right-symbolic')"
+
+#: src/prefs/visualization.js:182
+msgid "Monitor Ordering"
+msgstr "Ordning på övervakningsvärden"
+
+#: src/prefs/gpu.js:42 src/prefs/gpu.js:55 src/prefs/gpu.js:68
+#: src/prefs/gpu.js:111 src/prefs/processors.js:199 src/gpu/gpuMenu.js:29
+#: src/gpu/gpuMenuComponent.js:49 prefs.js:257
+msgid "GPU"
+msgstr "GPU"
+
+#: src/prefs/gpu.js:86
+msgid "Showing GPU info in the panel requires continuous GPU monitoring."
+msgstr ""
+"Att visa GPU-information i panelen kräver kontinuerlig GPU-övervakning."
+
+#: src/prefs/gpu.js:90
+msgid "Hint: You can instead choose to show GPU stats in Processors' menu."
+msgstr ""
+"Tips: Du kan istället välja att visa GPU-statistik i Processorernas meny."
+
+#: src/prefs/gpu.js:109
+msgid "Main GPU"
+msgstr "Huvud-GPU"
+
+#: src/prefs/gpu.js:109
+msgid "May require a restart."
+msgstr "Kan kräva omstart."
+
+#: src/prefs/gpu.js:118
+msgid "Monitoring of this GPU is not supported or a dependency is missing."
+msgstr "Övervakning av denna GPU stöds inte eller så saknas ett beroende."
+
+#: src/prefs/gpu.js:175
+msgid "Monitor"
+msgstr "Övervaka"
+
+#: src/prefs/gpu.js:198
+msgid "Set icon name (ie: 'gpu-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'gpu-symbolic')"
+
+#: src/prefs/gpu.js:212 src/prefs/gpu.js:258
+msgid "Activity Percentage"
+msgstr "Aktivitetsprocent"
+
+#: src/prefs/gpu.js:213
+msgid "Show Activity Percentage"
+msgstr "Visa aktivitetsprocent"
+
+#: src/prefs/gpu.js:216
+msgid "Set 0 to disable. Value is percentage of total GPU Activity usage."
+msgstr ""
+"Ange 0 för att inaktivera. Värdet anger den totala GPU-aktiviteten i "
+"procent."
+
+#: src/prefs/gpu.js:219
+msgid "Activity History Graph"
+msgstr "Aktivitetshistorikdiagram"
+
+#: src/prefs/gpu.js:220
+msgid "Show Activity History Graph"
+msgstr "Visa aktivitetens historikdiagram"
+
+#: src/prefs/gpu.js:223 src/prefs/gpu.js:245
+msgid "<b>Total usage</b> color."
+msgstr "Färg för <b>total användning</b>."
+
+#: src/prefs/gpu.js:227
+msgid "Realtime Activity Bar"
+msgstr "Aktivitetsfält i realtid"
+
+#: src/prefs/gpu.js:228
+msgid "Show Activity Bar"
+msgstr "Visa aktivitetsfältet"
+
+#: src/prefs/gpu.js:230 src/prefs/gpu.js:252
+msgid "Bar Color"
+msgstr "Stapelfärg"
+
+#: src/prefs/gpu.js:231 src/prefs/gpu.js:253
+msgid "GPU bar main color."
+msgstr "Huvudfärg på GPU-stapeln."
+
+#: src/prefs/gpu.js:234 src/prefs/gpu.js:259
+msgid "Memory Percentage"
+msgstr "Minnesprocent"
+
+#: src/prefs/gpu.js:235
+msgid "Show Memory Percentage"
+msgstr "Visa minnesprocent"
+
+#: src/prefs/gpu.js:238
+msgid "Set 0 to disable. Value is percentage of total GPU Memory usage."
+msgstr ""
+"Ange 0 för att inaktivera. Värdet anger användningen av GPU-minnet i "
+"procent."
+
+#: src/prefs/gpu.js:241
+msgid "Memory History Graph"
+msgstr "Minnets historikdiagram"
+
+#: src/prefs/gpu.js:242
+msgid "Show Memory History Graph"
+msgstr "Visa minnets historikdiagram"
+
+#: src/prefs/gpu.js:249
+msgid "Realtime Memory Bar"
+msgstr "Minnesfält i realtid"
+
+#: src/prefs/gpu.js:250
+msgid "Show Memory Bar"
+msgstr "Visa minnesfältet"
+
+#: src/prefs/gpu.js:260
+msgid "Memory Value"
+msgstr "Minnesvärde"
+
+#: src/prefs/processors.js:41 src/prefs/processors.js:54
+#: src/prefs/processors.js:67 prefs.js:222
+msgid "Processors"
+msgstr "Processorer"
+
+#: src/prefs/processors.js:91
+msgid "Cpu Usage"
+msgstr "CPU-användning"
+
+#: src/prefs/processors.js:97
+msgid "Cpu Cores Usage"
+msgstr "CPU-kärnornas användning"
+
+#: src/prefs/processors.js:108
+msgid "Load Average"
+msgstr "Genomsnittlig belastning"
+
+#: src/prefs/processors.js:124
+msgid "Set icon name (ie: 'cpu-symbolic')"
+msgstr "Ange ikonnamn (t.ex.: 'cpu-symbolic')"
+
+#: src/prefs/processors.js:137 src/prefs/processors.js:184
+msgid "Percentage"
+msgstr "Procent"
+
+#: src/prefs/processors.js:138
+msgid "Show Percentage"
+msgstr "Visa procent"
+
+#: src/prefs/processors.js:139 src/prefs/processors.js:185
+msgid "Single Core Percentage"
+msgstr "Procent för en enskild kärna"
+
+#: src/prefs/processors.js:142
+msgid "Set 0 to disable. Value is percentage of total cpu usage."
+msgstr ""
+"Ange 0 för att inaktivera. Värdet anger den totala CPU-användningen i "
+"procent."
+
+#: src/prefs/processors.js:145 src/network/networkMenu.js:1243
+msgid "Frequency"
+msgstr "Frekvens"
+
+#: src/prefs/processors.js:146
+msgid "Show Frequency"
+msgstr "Visa frekvens"
+
+#: src/prefs/processors.js:147
+msgid "Frequency Max Number of Figures"
+msgstr "Maximalt antal siffror för frekvens"
+
+#: src/prefs/processors.js:149
+msgid "Average"
+msgstr "Genomsnitt"
+
+#: src/prefs/processors.js:150
+msgid "Max"
+msgstr "Maximalt"
+
+#: src/prefs/processors.js:152
+msgid "Frequency Mode"
+msgstr "Frekvensläge"
+
+#: src/prefs/processors.js:157 src/prefs/processors.js:172
+msgid ""
+"<b>Total usage</b> color (<b>User usage</b> when breakdown is enabled)."
+msgstr ""
+"Färg för <b>total användning</b> (<b>användaranvändning</b> när uppdelning "
+"är aktiverad)."
+
+#: src/prefs/processors.js:163 src/prefs/processors.js:178
+msgid "<b>System usage</b> color."
+msgstr "Färg för <b>systemanvändning</b>."
+
+#: src/prefs/processors.js:169
+msgid "Realtime per-core Bars"
+msgstr "Staplar per kärna i realtid"
+
+#: src/prefs/processors.js:195
+msgid "Realtime Bars Breakdown"
+msgstr "Uppdelning av staplar i realtid"
+
+#: src/prefs/processors.js:197
+msgid "Core Bars Breakdown"
+msgstr "Uppdelning av kärnornas staplar"
+
+#: src/prefs/processors.js:198
+msgid "Top Processes Single Core"
+msgstr "Processer med högst belastning på en kärna"
+
+#: src/prefs/processors.js:201
+msgid "Show GPU info"
+msgstr "Visa GPU-information"
+
+#: src/prefs/processors.js:202
+msgid "Only works if GPU header is disabled."
+msgstr "Fungerar bara om GPU-huvudet är inaktiverat."
+
+#: src/sensors/sensorsMenu.js:54
+msgid "No sensor found"
+msgstr "Ingen sensor hittades"
+
+#: src/sensors/sensorsMenu.js:244
+#, javascript-format
+msgid "%d sensor"
+msgid_plural "%d sensors"
+msgstr[0] "%d sensor"
+msgstr[1] "%d sensorer"
+
+#: src/network/networkMenu.js:79
+msgid "Global Upload:"
+msgstr "Global uppladdning:"
+
+#: src/network/networkMenu.js:91
+msgid "Global Download:"
+msgstr "Global nedladdning:"
+
+#: src/network/networkMenu.js:116
+msgid "Upload Activity"
+msgstr "Uppladdningsaktivitet"
+
+#: src/network/networkMenu.js:118 src/network/networkMenu.js:140
+#: src/network/networkMenu.js:1152 src/network/networkMenu.js:1176
+#: src/memory/memoryMenu.js:146 src/memory/memoryMenu.js:402
+msgid "Total"
+msgstr "Total"
+
+#: src/network/networkMenu.js:125 src/network/networkMenu.js:147
+#: src/network/networkMenu.js:1159 src/network/networkMenu.js:1183
+msgid "Packets"
+msgstr "Paket"
+
+#: src/network/networkMenu.js:132 src/network/networkMenu.js:154
+#: src/network/networkMenu.js:1166 src/network/networkMenu.js:1193
+msgid "Errors/Dropped"
+msgstr "Fel/Tappade"
+
+#: src/network/networkMenu.js:138
+msgid "Download Activity"
+msgstr "Nedladdningsaktivitet"
+
+#: src/network/networkMenu.js:168
+msgid "(click to show)"
+msgstr "(klicka för att visa)"
+
+#: src/network/networkMenu.js:425
+msgid "Public IP"
+msgstr "Offentlig IP"
+
+#: src/network/networkMenu.js:435
+msgid "Public IPv4:"
+msgstr "Offentlig IPv4:"
+
+#: src/network/networkMenu.js:452
+msgid "Public IPv6:"
+msgstr "Offentlig IPv6:"
+
+#: src/network/networkMenu.js:499
+msgid "Updated a long time ago"
+msgstr "Uppdaterat för länge sedan"
+
+#: src/network/networkMenu.js:501
+msgid "Updated a few seconds ago"
+msgstr "Uppdaterade för några sekunder sedan"
+
+#: src/network/networkMenu.js:503
+msgid "Updated less than a minute ago"
+msgstr "Uppdaterad för mindre än en minut sedan"
+
+#: src/network/networkMenu.js:505
+msgid "Updated about a minute ago"
+msgstr "Uppdaterad för ungefär en minut sedan"
+
+#: src/network/networkMenu.js:507
+msgid "Updated about 2 minutes ago"
+msgstr "Uppdaterad för ca 2 minuter sedan"
+
+#: src/network/networkMenu.js:509
+msgid "Updated about 5 minutes ago"
+msgstr "Uppdaterad för ca 5 minuter sedan"
+
+#: src/network/networkMenu.js:511
+msgid "Updated more than 5 minutes ago"
+msgstr "Uppdaterad för mer än 5 minuter sedan"
+
+#: src/network/networkMenu.js:512
+msgid "Click to refresh"
+msgstr "Klicka för att uppdatera"
+
+#: src/network/networkMenu.js:514
+msgid "Refreshing..."
+msgstr "Uppdaterar…"
+
+#: src/network/networkMenu.js:516
+msgid "Done"
+msgstr "Klart"
+
+#: src/network/networkMenu.js:520
+msgid "Default Routes"
+msgstr "Standardrutter"
+
+#: src/network/networkMenu.js:559
+msgid "Route"
+msgstr "Rutt"
+
+#: src/network/networkMenu.js:565
+msgid "Metric"
+msgstr "Metrik"
+
+#: src/network/networkMenu.js:572
+msgid "Device"
+msgstr "Enhet"
+
+#: src/network/networkMenu.js:579
+msgid "Gateway"
+msgstr "Gateway"
+
+#: src/network/networkMenu.js:586 src/storage/storageMenu.js:609
+msgid "Type"
+msgstr "Typ"
+
+#: src/network/networkMenu.js:593
+msgid "Destination"
+msgstr "Mål"
+
+#: src/network/networkMenu.js:600
+msgid "Protocol"
+msgstr "Protokoll"
+
+#: src/network/networkMenu.js:607 src/network/networkMenu.js:1123
+msgid "Scope"
+msgstr "Omfång"
+
+#: src/network/networkMenu.js:614
+msgid "Flags"
+msgstr "Flaggor"
+
+#: src/network/networkMenu.js:643
+msgid "Interfaces"
+msgstr "Gränssnitt"
+
+#: src/network/networkMenu.js:646
+msgid "No network interface found"
+msgstr "Inget nätverksgränssnitt hittades"
+
+#: src/network/networkMenu.js:862
+msgctxt "short for upload"
+msgid "U"
+msgstr "Upp"
+
+#: src/network/networkMenu.js:888
+msgctxt "short for download"
+msgid "D"
+msgstr "Ned"
+
+#: src/network/networkMenu.js:965 src/storage/storageMenu.js:608
+#: src/gpu/gpuMenuComponent.js:473 src/gpu/gpuMenuComponent.js:1287
+#: src/gpu/gpuMenuComponent.js:1318
+msgid "Name"
+msgstr "Namn"
+
+#: src/network/networkMenu.js:972
+msgid "Alt Names"
+msgstr "Alternativa namn"
+
+#: src/network/networkMenu.js:981
+msgid "Interface Index"
+msgstr "Gränssnittsindex"
+
+#: src/network/networkMenu.js:990
+msgid "MAC Address"
+msgstr "MAC-adress"
+
+#: src/network/networkMenu.js:999 src/storage/storageMenu.js:698
+msgid "Group"
+msgstr "Grupp"
+
+#: src/network/networkMenu.js:1008
+msgid "Speed"
+msgstr "Hastighet"
+
+#: src/network/networkMenu.js:1017
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/network/networkMenu.js:1026
+msgid "MTU"
+msgstr "MTU"
+
+#: src/network/networkMenu.js:1035
+msgid "Tx Queue Length"
+msgstr "Tx-kölängd"
+
+#: src/network/networkMenu.js:1044
+msgid "Link Type"
+msgstr "Länktyp"
+
+#: src/network/networkMenu.js:1053
+msgid "Operative State"
+msgstr "Drifttillstånd"
+
+#: src/network/networkMenu.js:1062
+msgid "Qdisc"
+msgstr "Ködisciplin (qdisc)"
+
+#: src/network/networkMenu.js:1095
+msgid "Family"
+msgstr "Adressfamilj"
+
+#: src/network/networkMenu.js:1102
+msgid "Local"
+msgstr "Lokal adress"
+
+#: src/network/networkMenu.js:1109
+msgid "Prefix Length"
+msgstr "Prefixlängd"
+
+#: src/network/networkMenu.js:1116
+msgid "Broadcast"
+msgstr "Sändningsadress"
+
+#: src/network/networkMenu.js:1149
+msgid "Upload"
+msgstr "Uppladdning"
+
+#: src/network/networkMenu.js:1173
+msgid "Download"
+msgstr "Nedladdning"
+
+#: src/network/networkMenu.js:1207
+msgid "IEEE"
+msgstr "IEEE"
+
+#: src/network/networkMenu.js:1219
+msgid "SSID"
+msgstr "SSID"
+
+#: src/network/networkMenu.js:1231 src/storage/storageMenu.js:700
+msgid "Mode"
+msgstr "Läge"
+
+#: src/network/networkMenu.js:1255
+msgid "Access Point"
+msgstr "Åtkomstpunkt"
+
+#: src/network/networkMenu.js:1267
+msgid "Bit Rate"
+msgstr "Bithastighet"
+
+#: src/network/networkMenu.js:1279
+msgid "TX Power"
+msgstr "Sändareffekt"
+
+#: src/network/networkMenu.js:1291
+msgid "Link Quality"
+msgstr "Länkkvalitet"
+
+#: src/network/networkMenu.js:1303
+msgid "Signal Level"
+msgstr "Signalstyrka"
+
+#: src/storage/storageMenu.js:69
+msgid "Global Read:"
+msgstr "Global läsning:"
+
+#: src/storage/storageMenu.js:81
+msgid "Global Write:"
+msgstr "Global skrivning:"
+
+#: src/storage/storageMenu.js:106
+msgid "Total Activity"
+msgstr "Total aktivitet"
+
+#: src/storage/storageMenu.js:108 src/storage/storageMenu.js:745
+msgid "Read"
+msgstr "Läsning"
+
+#: src/storage/storageMenu.js:115 src/storage/storageMenu.js:752
+msgid "Write"
+msgstr "Skrivning"
+
+#: src/storage/storageMenu.js:128 src/storage/storageMenu.js:1215
+msgid "(click to show all system processes)"
+msgstr "(klicka för att visa alla systemprocesser)"
+
+#: src/storage/storageMenu.js:325
+msgid "No storage device found"
+msgstr "Ingen lagringsenhet hittades"
+
+#: src/storage/storageMenu.js:527
+msgctxt "short for read"
+msgid "R"
+msgstr "Läsning"
+
+#: src/storage/storageMenu.js:553
+msgctxt "short for write"
+msgid "W"
+msgstr "Skrivning"
+
+#: src/storage/storageMenu.js:603
+msgid "Basic Info"
+msgstr "Grundläggande information"
+
+#: src/storage/storageMenu.js:610
+msgid "Model"
+msgstr "Modell"
+
+#: src/storage/storageMenu.js:611 src/gpu/gpuMenuComponent.js:536
+msgid "Vendor"
+msgstr "Leverantör"
+
+#: src/storage/storageMenu.js:612
+msgid "Serial"
+msgstr "Serienummer"
+
+#: src/storage/storageMenu.js:613
+msgid "Size"
+msgstr "Storlek"
+
+#: src/storage/storageMenu.js:614
+msgid "State"
+msgstr "Tillstånd"
+
+#: src/storage/storageMenu.js:615
+msgid "Subsystems"
+msgstr "Delsystem"
+
+#: src/storage/storageMenu.js:619
+msgid "File System and Mounting Info"
+msgstr "Filsystem och monteringsinformation"
+
+#: src/storage/storageMenu.js:624
+msgid "File System Type"
+msgstr "Filsystemtyp"
+
+#: src/storage/storageMenu.js:625
+msgid "Label"
+msgstr "Etikett"
+
+#: src/storage/storageMenu.js:626
+msgid "UUID"
+msgstr "UUID"
+
+#: src/storage/storageMenu.js:627
+msgid "Mount Points"
+msgstr "Monteringspunkter"
+
+#: src/storage/storageMenu.js:628
+msgid "Available Space"
+msgstr "Tillgängligt utrymme"
+
+#: src/storage/storageMenu.js:629
+msgid "File System Size"
+msgstr "Filsystemstorlek"
+
+#: src/storage/storageMenu.js:630
+msgid "Used Space"
+msgstr "Använt utrymme"
+
+#: src/storage/storageMenu.js:631
+msgid "Used Space (%)"
+msgstr "Användt utrymme (%)"
+
+#: src/storage/storageMenu.js:632
+msgid "File System Version"
+msgstr "Filsystemversion"
+
+#: src/storage/storageMenu.js:633
+msgid "File System Roots"
+msgstr "Filsystemrötter"
+
+#: src/storage/storageMenu.js:637
+msgid "Physical and Disk Details"
+msgstr "Fysiska diskdetaljer"
+
+#: src/storage/storageMenu.js:642
+msgid "Physical Sector Size"
+msgstr "Fysisk sektorstorlek"
+
+#: src/storage/storageMenu.js:643
+msgid "Logical Sector Size"
+msgstr "Logisk sektorstorlek"
+
+#: src/storage/storageMenu.js:644
+msgid "Minimum IO Size"
+msgstr "Minsta IO-storlek"
+
+#: src/storage/storageMenu.js:645
+msgid "Optimal IO Size"
+msgstr "Optimal IO-storlek"
+
+#: src/storage/storageMenu.js:646
+msgid "Rotational"
+msgstr "Roterande"
+
+#: src/storage/storageMenu.js:647
+msgid "Request Size"
+msgstr "Begäransstorlek"
+
+#: src/storage/storageMenu.js:648
+msgid "Alignment Offset"
+msgstr "Justeringsförskjutning"
+
+#: src/storage/storageMenu.js:649
+msgid "Discard Alignment"
+msgstr "Justering för discard"
+
+#: src/storage/storageMenu.js:650
+msgid "Discard Granularity"
+msgstr "Kornighet för discard"
+
+#: src/storage/storageMenu.js:651
+msgid "Discard Max Size"
+msgstr "Maximal storlek för discard"
+
+#: src/storage/storageMenu.js:652
+msgid "Discard Zeroes Data"
+msgstr "Discard nollställer data"
+
+#: src/storage/storageMenu.js:656
+msgid "Partition Info"
+msgstr "Partitionsinformation"
+
+#: src/storage/storageMenu.js:661
+msgid "Partition Type"
+msgstr "Partitionstyp"
+
+#: src/storage/storageMenu.js:662
+msgid "Partition Label"
+msgstr "Partitionsetikett"
+
+#: src/storage/storageMenu.js:663
+msgid "Partition UUID"
+msgstr "Partitionens UUID"
+
+#: src/storage/storageMenu.js:664
+msgid "Partition Number"
+msgstr "Partitionsnummer"
+
+#: src/storage/storageMenu.js:665
+msgid "Partition Table Type"
+msgstr "Typ av partitionstabell"
+
+#: src/storage/storageMenu.js:666
+msgid "Partition Table UUID"
+msgstr "Partitionstabellens UUID"
+
+#: src/storage/storageMenu.js:670
+msgid "Performance and Settings"
+msgstr "Prestanda och inställningar"
+
+#: src/storage/storageMenu.js:675
+msgid "Read Ahead"
+msgstr "Läs framåt"
+
+#: src/storage/storageMenu.js:676
+msgid "Scheduler"
+msgstr "Schemaläggare"
+
+#: src/storage/storageMenu.js:677
+msgid "Direct Access"
+msgstr "Direkt åtkomst"
+
+#: src/storage/storageMenu.js:678
+msgid "Multiqueue"
+msgstr "Flerkö"
+
+#: src/storage/storageMenu.js:682
+msgid "Advanced Identifiers and States"
+msgstr "Avancerade identifierare och tillstånd"
+
+#: src/storage/storageMenu.js:687
+msgid "ID Link"
+msgstr "ID-länk"
+
+#: src/storage/storageMenu.js:688
+msgid "ID"
+msgstr "ID"
+
+#: src/storage/storageMenu.js:689
+msgid "Major:Minor"
+msgstr "Major:minor"
+
+#: src/storage/storageMenu.js:690
+msgid "HCTL"
+msgstr "HCTL"
+
+#: src/storage/storageMenu.js:691
+msgid "Kernel Name"
+msgstr "Kärnans namn"
+
+#: src/storage/storageMenu.js:692
+msgid "Path"
+msgstr "Väg"
+
+#: src/storage/storageMenu.js:693
+msgid "Revision"
+msgstr "Revision"
+
+#: src/storage/storageMenu.js:694
+msgid "World Wide Name"
+msgstr "World Wide Name (WWN)"
+
+#: src/storage/storageMenu.js:695
+msgid "Transport"
+msgstr "Transport"
+
+#: src/storage/storageMenu.js:696
+msgid "Hotplug"
+msgstr "Hotplug"
+
+#: src/storage/storageMenu.js:697
+msgid "Random"
+msgstr "Slumpmässig"
+
+#: src/storage/storageMenu.js:699
+msgid "Owner"
+msgstr "Ägare"
+
+#: src/storage/storageMenu.js:701
+msgid "Read Only"
+msgstr "Skrivskyddad"
+
+#: src/storage/storageMenu.js:702
+msgid "Removable"
+msgstr "Flyttbar"
+
+#: src/storage/storageMenu.js:703
+msgid "Write Same"
+msgstr "Samma skrivning (Write Same)"
+
+#: src/storage/storageMenu.js:704
+msgid "Zoned"
+msgstr "Zonad"
+
+#: src/storage/storageMenu.js:705
+msgid "Zone Size"
+msgstr "Zonstorlek"
+
+#: src/storage/storageMenu.js:706
+msgid "Zone Write Granularity"
+msgstr "Skrivgranularitet för zon"
+
+#: src/storage/storageMenu.js:707
+msgid "Zone Append"
+msgstr "Zonbaserad tilläggsskrivning"
+
+#: src/storage/storageMenu.js:708
+msgid "Zone Number"
+msgstr "Zonnummer"
+
+#: src/storage/storageMenu.js:709
+msgid "Zone Open Max"
+msgstr "Maximalt antal öppna zoner"
+
+#: src/storage/storageMenu.js:710
+msgid "Zone Active Max"
+msgstr "Maximalt antal aktiva zoner"
+
+#: src/storage/storageMenu.js:743
+msgid "Total Device Activity"
+msgstr "Total enhetsaktivitet"
+
+#: src/storage/storageMenu.js:800
+msgid "Disk"
+msgstr "Disk"
+
+#: src/storage/storageMenu.js:1151
+msgid "Yes"
+msgstr "Ja"
+
+#: src/storage/storageMenu.js:1151
+msgid "No"
+msgstr "Nej"
+
+#: src/storage/storageMenu.js:1205
+msgid "(showing all system processes)"
+msgstr "(visar alla systemprocesser)"
+
+#: src/memory/memoryMenu.js:63
+msgid "Allocated:"
+msgstr "Allokerat:"
+
+#: src/memory/memoryMenu.js:75 src/memory/memoryMenu.js:361
+#: src/gpu/gpuMenuComponent.js:284 src/gpu/gpuMenuComponent.js:1213
+msgid "Used:"
+msgstr "Använt:"
+
+#: src/memory/memoryMenu.js:87
+msgid "Free:"
+msgstr "Ledigt:"
+
+#: src/memory/memoryMenu.js:144
+msgid "Memory Usage Raw Info"
+msgstr "Rådata om minnesanvändning"
+
+#: src/memory/memoryMenu.js:156
+msgid "Allocated"
+msgstr "Allokerat"
+
+#: src/memory/memoryMenu.js:169 src/memory/memoryMenu.js:412
+msgid "Used"
+msgstr "Använt"
+
+#: src/memory/memoryMenu.js:179 src/memory/memoryMenu.js:422
+msgid "Free"
+msgstr "Ledigt"
+
+#: src/memory/memoryMenu.js:189
+msgid "Available"
+msgstr "Tillgängligt"
+
+#: src/memory/memoryMenu.js:202
+msgid "Allocatable"
+msgstr "Allokerbart"
+
+#: src/memory/memoryMenu.js:228
+msgid "Buffers"
+msgstr "Buffertar"
+
+#: src/memory/memoryMenu.js:238 src/memory/memoryMenu.js:432
+msgid "Cached"
+msgstr "Cachad"
+
+#: src/memory/memoryMenu.js:400
+msgid "Swap Info"
+msgstr "Information om växlingsminne"
+
+#: src/memory/memoryMenu.js:442
+msgid "Zswap"
+msgstr "Zswap"
+
+#: src/memory/memoryMenu.js:452
+msgid "Zswapped"
+msgstr "Komprimerat i Zswap"
+
+#: src/memory/memoryMenu.js:461
+msgid "Swap Devices"
+msgstr "Byt enheter"
+
+#: src/gpu/gpuMenuComponent.js:73 src/gpu/gpuMenuComponent.js:103
+msgid "No GPU found"
+msgstr "Ingen GPU hittades"
+
+#: src/gpu/gpuMenuComponent.js:78
+msgid "GPUs"
+msgstr "GPU:er"
+
+#: src/gpu/gpuMenuComponent.js:162
+msgid "No Connected Display"
+msgstr "Ingen ansluten skärm"
+
+#: src/gpu/gpuMenuComponent.js:190 src/gpu/gpuMenuComponent.js:1121
+msgid "Activity"
+msgstr "Aktivitet"
+
+#: src/gpu/gpuMenuComponent.js:240 src/gpu/gpuMenuComponent.js:1172
+msgid "VRAM"
+msgstr "VRAM"
+
+#: src/gpu/gpuMenuComponent.js:466
+msgid "GPU info"
+msgstr "GPU-information"
+
+#: src/gpu/gpuMenuComponent.js:503
+msgid "Subsystem"
+msgstr "Delsystem"
+
+#: src/gpu/gpuMenuComponent.js:544
+msgid "Vendor ID"
+msgstr "Leverantörs-ID"
+
+#: src/gpu/gpuMenuComponent.js:553
+msgid "Product ID"
+msgstr "Produkt-ID"
+
+#: src/gpu/gpuMenuComponent.js:561
+msgid "PCI"
+msgstr "PCI"
+
+#: src/gpu/gpuMenuComponent.js:573
+msgid "Drivers"
+msgstr "Drivrutiner"
+
+#: src/gpu/gpuMenuComponent.js:582
+msgid "Modules"
+msgstr "Moduler"
+
+#: src/gpu/gpuMenuComponent.js:646
+msgid "Displays"
+msgstr "Skärmar"
+
+#: src/gpu/gpuMenuComponent.js:648
+msgid "No displays found"
+msgstr "Inga skärmar hittades"
+
+#: src/gpu/gpuMenuComponent.js:681
+msgid "Status"
+msgstr "Status"
+
+#: src/gpu/gpuMenuComponent.js:693
+msgid "Product Code"
+msgstr "Produktkod"
+
+#: src/gpu/gpuMenuComponent.js:705
+msgid "Serial Number"
+msgstr "Serienummer"
+
+#: src/gpu/gpuMenuComponent.js:717
+msgid "Manufacturer Date"
+msgstr "Tillverkarens datum"
+
+#: src/gpu/gpuMenuComponent.js:729
+msgid "EDID Version"
+msgstr "EDID-version"
+
+#: src/gpu/gpuMenuComponent.js:741
+msgid "Display Size"
+msgstr "Skärmstorlek"
+
+#: src/gpu/gpuMenuComponent.js:753 src/gpu/gpuMenuComponent.js:979
+msgid "Native Resolution"
+msgstr "Ursprunglig upplösning"
+
+#: src/gpu/gpuMenuComponent.js:765 src/gpu/gpuMenuComponent.js:998
+msgid "Refresh Rate"
+msgstr "Uppdateringsfrekvens"
+
+#: src/gpu/gpuMenuComponent.js:777
+msgid "Display Gamma"
+msgstr "Skärmgamma"
+
+#: src/gpu/gpuMenuComponent.js:789
+msgid "Display Type"
+msgstr "Skärmtyp"
+
+#: src/gpu/gpuMenuComponent.js:801
+msgid "Capabilities"
+msgstr "Funktioner"
+
+#: src/gpu/gpuMenuComponent.js:880
+msgid "Enabled"
+msgstr "Aktiverad"
+
+#: src/gpu/gpuMenuComponent.js:883
+msgid "Disabled"
+msgstr "Inaktiverad"
+
+#: src/gpu/gpuMenuComponent.js:976
+msgid "Native Resolutions"
+msgstr "Ursprungliga upplösningar"
+
+#: src/gpu/gpuMenuComponent.js:995
+msgid "Refresh Rates"
+msgstr "Uppdateringsfrekvenser"
+
+#: src/gpu/gpuMenuComponent.js:1023
+msgid "RGB 4:4:4"
+msgstr "RGB 4:4:4"
+
+#: src/gpu/gpuMenuComponent.js:1027
+msgid "RGB 4:4:4 + YCrCb 4:4:4"
+msgstr "RGB 4:4:4 + YCrCb 4:4:4"
+
+#: src/gpu/gpuMenuComponent.js:1031
+msgid "RGB 4:4:4 + YCrCb 4:2:2"
+msgstr "RGB 4:4:4 + YCrCb 4:2:2"
+
+#: src/gpu/gpuMenuComponent.js:1034
+msgid "RGB 4:4:4 + YCrCb 4:4:4 + YCrCb 4:2:2"
+msgstr "RGB 4:4:4 + YCrCb 4:4:4 + YCrCb 4:2:2"
+
+#: src/gpu/gpuMenuComponent.js:1042
+msgid "Monochrome or Grayscale"
+msgstr "Monokrom eller gråskala"
+
+#: src/gpu/gpuMenuComponent.js:1045
+msgid "RGB color"
+msgstr "RGB-färg"
+
+#: src/gpu/gpuMenuComponent.js:1048
+msgid "Non-RGB color"
+msgstr "Icke-RGB-färg"
+
+#: src/gpu/gpuMenuComponent.js:1063
+msgid "Digital Input"
+msgstr "Digital ingång"
+
+#: src/gpu/gpuMenuComponent.js:1065
+msgid "VESA DFP"
+msgstr "VESA DFP"
+
+#: src/gpu/gpuMenuComponent.js:1070
+msgid "White Sync Levels: "
+msgstr "Vita synkroniseringsnivåer: "
+
+#: src/gpu/gpuMenuComponent.js:1073
+msgid "Blank to Black"
+msgstr "Släckning till svart"
+
+#: src/gpu/gpuMenuComponent.js:1076
+msgid "Separate Sync"
+msgstr "Separat synkronisering"
+
+#: src/gpu/gpuMenuComponent.js:1079
+msgid "Composite Sync"
+msgstr "Kompositsynkronisering"
+
+#: src/gpu/gpuMenuComponent.js:1082
+msgid "Sync on Green"
+msgstr "Synkronisering via grön kanal"
+
+#: src/gpu/gpuMenuComponent.js:1085
+msgid "VSync Serrated"
+msgstr "Sågtandad VSync-signal"
+
+#: src/gpu/gpuMenuComponent.js:1089
+msgid "DPMS Standby"
+msgstr "DPMS-viloläge"
+
+#: src/gpu/gpuMenuComponent.js:1092
+msgid "DPMS Suspend"
+msgstr "DPMS-sovläge"
+
+#: src/gpu/gpuMenuComponent.js:1095
+msgid "DPMS Active Off"
+msgstr "DPMS aktivt av"
+
+#: src/gpu/gpuMenuComponent.js:1098
+msgid "Standard sRGB"
+msgstr "Standard sRGB"
+
+#: src/gpu/gpuMenuComponent.js:1101
+msgid "Preferred Timing"
+msgstr "Föredragen timing"
+
+#: src/gpu/gpuMenuComponent.js:1104
+msgid "GTF Supported"
+msgstr "GTF stöds"
+
+#: src/gpu/gpuMenuComponent.js:1599
+#, javascript-format
+msgid "%d/%d Displays Connected"
+msgstr "%d/%d skärmar anslutna"
+
+#: prefs.js:172
+msgid "Overview"
+msgstr "Översikt"
