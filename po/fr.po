@@ -1,0 +1,2406 @@
+# French translation for Astra Monitor.
+# Copyright (C) 2026 Lju
+# This file is distributed under the same license as the Astra Monitor package.
+# kekel87, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Astra Monitor 62\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-12 10:49+0200\n"
+"PO-Revision-Date: 2026-12-11 10:30+0100\n"
+"Last-Translator: kekel87\n"
+"Language-Team: French\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/processor/processorMenu.js:38 src/prefs/processors.js:194
+msgid "CPU"
+msgstr "Processeur"
+
+#: src/processor/processorMenu.js:59 src/processor/processorMenu.js:62
+msgid "Loading CPU info..."
+msgstr "Chargement des infos du processeur…"
+
+#: src/processor/processorMenu.js:113
+msgid "CPU info"
+msgstr "Infos du processeur"
+
+#: src/processor/processorMenu.js:193 src/memory/memoryMenu.js:51
+#: src/memory/memoryMenu.js:373 src/gpu/gpuMenuComponent.js:305
+#: src/gpu/gpuMenuComponent.js:1234
+msgid "Total:"
+msgstr "Total :"
+
+#: src/processor/processorMenu.js:201
+msgid "User:"
+msgstr "Utilisateur :"
+
+#: src/processor/processorMenu.js:209
+msgid "System:"
+msgstr "Système :"
+
+#: src/processor/processorMenu.js:238
+msgid "CPU Category Usage Raw Info"
+msgstr "Détail brut de l’utilisation par catégorie"
+
+#: src/processor/processorMenu.js:240
+msgid "User"
+msgstr "Utilisateur"
+
+#: src/processor/processorMenu.js:247
+msgid "Nice"
+msgstr "Nice"
+
+#: src/processor/processorMenu.js:254
+msgid "System"
+msgstr "Système"
+
+#: src/processor/processorMenu.js:261
+msgid "Idle"
+msgstr "Inactif"
+
+#: src/processor/processorMenu.js:268
+msgid "I/O wait"
+msgstr "Attente E/S"
+
+#: src/processor/processorMenu.js:275
+msgid "IRQ"
+msgstr "IRQ"
+
+#: src/processor/processorMenu.js:282
+msgid "Soft IRQ"
+msgstr "IRQ logicielles"
+
+#: src/processor/processorMenu.js:289
+msgid "Steal"
+msgstr "Vol"
+
+#: src/processor/processorMenu.js:378
+msgid "CPU Cores Usage Info"
+msgstr "Détail de l’utilisation par cœur"
+
+#: src/processor/processorMenu.js:422
+msgid "GHz"
+msgstr "GHz"
+
+#: src/processor/processorMenu.js:437 src/processor/processorMenu.js:478
+#: src/storage/storageMenu.js:123 src/storage/storageMenu.js:243
+#: src/storage/storageMenu.js:1206 src/storage/storageMenu.js:1207
+#: src/storage/storageMenu.js:1216 src/storage/storageMenu.js:1217
+#: src/memory/memoryMenu.js:249 src/memory/memoryMenu.js:296
+msgid "Top processes"
+msgstr "Principaux processus"
+
+#: src/processor/processorMenu.js:511
+msgid "Load average"
+msgstr "Charge moyenne"
+
+#: src/processor/processorMenu.js:534
+msgctxt "short for 1 minute"
+msgid "1m"
+msgstr "1 min"
+
+#: src/processor/processorMenu.js:554
+msgctxt "short for 5 minutes"
+msgid "5m"
+msgstr "5 min"
+
+#: src/processor/processorMenu.js:574
+msgctxt "short for 15 minutes"
+msgid "15m"
+msgstr "15 min"
+
+#: src/processor/processorMenu.js:630
+msgid "System uptime"
+msgstr "Temps de fonctionnement"
+
+#: src/processor/processorMenu.js:786
+msgid "Offline"
+msgstr "Hors ligne"
+
+#: src/processor/processorGraph.js:86 src/network/networkGraph.js:95
+#: src/storage/storageGraph.js:95 src/memory/memoryGraph.js:86
+#: src/gpu/gpuActivityGraph.js:83 src/gpu/gpuMemoryGraph.js:83
+#, javascript-format
+msgid "%d min ago"
+msgid_plural "%d mins ago"
+msgstr[0] "il y a %d min"
+msgstr[1] "il y a %d min"
+
+#: src/processor/processorGraph.js:89 src/network/networkGraph.js:98
+#: src/storage/storageGraph.js:98 src/memory/memoryGraph.js:89
+#: src/gpu/gpuActivityGraph.js:86 src/gpu/gpuMemoryGraph.js:86
+msgid "now"
+msgstr "maintenant"
+
+#: src/prefs/sensors.js:41 src/prefs/sensors.js:54 src/prefs/sensors.js:67
+#: src/prefs/sensors.js:82 src/prefs/sensors.js:112
+#: src/sensors/sensorsMenu.js:51 src/gpu/gpuMenuComponent.js:400
+#: src/gpu/gpuMenuComponent.js:1362 prefs.js:389
+msgid "Sensors"
+msgstr "Capteurs"
+
+#: src/prefs/sensors.js:80 src/prefs/memory.js:80 src/prefs/storage.js:82
+#: src/prefs/network.js:82 src/prefs/gpu.js:81 src/prefs/gpu.js:83
+#: src/prefs/processors.js:80 src/prefs/processors.js:82 prefs.js:232
+#: prefs.js:267 prefs.js:294 prefs.js:329 prefs.js:364 prefs.js:399
+msgid "General"
+msgstr "Général"
+
+#: src/prefs/sensors.js:83 src/prefs/sensors.js:154 src/prefs/sensors.js:166
+#: src/prefs/memory.js:83 src/prefs/storage.js:85 src/prefs/network.js:85
+#: src/prefs/gpu.js:85 src/prefs/processors.js:83
+msgid "Show"
+msgstr "Afficher"
+
+#: src/prefs/sensors.js:84 src/prefs/memory.js:84 src/prefs/storage.js:86
+#: src/prefs/network.js:86 src/prefs/gpu.js:93 src/prefs/processors.js:84
+msgid "Update frequency (seconds)"
+msgstr "Fréquence de mise à jour (secondes)"
+
+#: src/prefs/sensors.js:86
+msgctxt "Celsius unit measure choice"
+msgid "Celsius"
+msgstr "Celsius"
+
+#: src/prefs/sensors.js:87
+msgctxt "Fahrenheit unit measure choice"
+msgid "Fahrenheit"
+msgstr "Fahrenheit"
+
+#: src/prefs/sensors.js:89
+msgid "Temperature Unit"
+msgstr "Unité de température"
+
+#: src/prefs/sensors.js:90
+msgid "Ignored Sensors"
+msgstr "Capteurs ignorés"
+
+#: src/prefs/sensors.js:92
+msgid "Ignored Sensors Regex"
+msgstr "Regex des capteurs ignorés"
+
+#: src/prefs/sensors.js:93
+msgid "Completely ignore sensors matching this regex"
+msgstr "Ignorer complètement les capteurs correspondant à cette regex"
+
+#: src/prefs/sensors.js:97
+msgid "Ignored Sensors Category Regex"
+msgstr "Regex des catégories de capteurs ignorées"
+
+#: src/prefs/sensors.js:98
+msgid "Categories are like \"Package\", \"Core\", \"Edge\", etc."
+msgstr "Les catégories sont par exemple « Package », « Core », « Edge », etc."
+
+#: src/prefs/sensors.js:102
+msgid "Ignored Sensors Attribute Regex"
+msgstr "Regex des attributs de capteurs ignorés"
+
+#: src/prefs/sensors.js:103
+msgid "Attributes are like \"Alarm\", \"Min\", \"Max\", \"Crit\", etc."
+msgstr "Les attributs sont par exemple « Alarm », « Min », « Max », « Crit », etc."
+
+#: src/prefs/sensors.js:106 src/prefs/memory.js:105 src/prefs/storage.js:198
+#: src/prefs/network.js:159 src/prefs/processors.js:85
+msgid "Data Sources"
+msgstr "Sources de données"
+
+#: src/prefs/sensors.js:108 src/prefs/memory.js:107 src/prefs/memory.js:113
+#: src/prefs/storage.js:200 src/prefs/storage.js:206 src/prefs/storage.js:211
+#: src/prefs/network.js:161 src/prefs/network.js:167 src/prefs/network.js:182
+#: src/prefs/processors.js:87 src/prefs/processors.js:93
+#: src/prefs/processors.js:99 src/prefs/processors.js:105
+msgid "Auto"
+msgstr "Auto"
+
+#: src/prefs/sensors.js:118 src/prefs/sensors.js:120 src/prefs/memory.js:123
+#: src/prefs/memory.js:125 src/prefs/storage.js:220 src/prefs/storage.js:222
+#: src/prefs/network.js:192 src/prefs/gpu.js:188 src/prefs/gpu.js:190
+#: src/prefs/processors.js:114 src/prefs/processors.js:116 prefs.js:240
+#: prefs.js:275 prefs.js:302 prefs.js:337 prefs.js:372 prefs.js:407
+msgid "Header"
+msgstr "En-tête"
+
+#: src/prefs/sensors.js:121 src/prefs/memory.js:126 src/prefs/storage.js:223
+#: src/prefs/network.js:195 src/prefs/gpu.js:191 src/prefs/processors.js:117
+msgid "Indicators Order"
+msgstr "Ordre des indicateurs"
+
+#: src/prefs/sensors.js:124 src/prefs/memory.js:129 src/prefs/storage.js:226
+#: src/prefs/network.js:198 src/prefs/gpu.js:194 src/prefs/processors.js:120
+msgid "Icon"
+msgstr "Icône"
+
+#: src/prefs/sensors.js:125 src/prefs/memory.js:130 src/prefs/storage.js:227
+#: src/prefs/network.js:199 src/prefs/gpu.js:195 src/prefs/processors.js:121
+msgid "Show Icon"
+msgstr "Afficher l’icône"
+
+#: src/prefs/sensors.js:127 src/prefs/memory.js:132 src/prefs/storage.js:229
+#: src/prefs/network.js:201 src/prefs/gpu.js:197 src/prefs/processors.js:123
+msgid "Icon Name"
+msgstr "Nom de l’icône"
+
+#: src/prefs/sensors.js:128
+msgid "Set icon name (ie: 'temperature-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « temperature-symbolic »)"
+
+#: src/prefs/sensors.js:130 src/prefs/memory.js:135 src/prefs/storage.js:232
+#: src/prefs/network.js:204 src/prefs/visualization.js:171
+#: src/prefs/visualization.js:178 src/prefs/gpu.js:200
+#: src/prefs/processors.js:126
+msgid "Set to empty to disable icon override"
+msgstr "Laisser vide pour ne pas remplacer l’icône"
+
+#: src/prefs/sensors.js:133 src/prefs/memory.js:138 src/prefs/storage.js:235
+#: src/prefs/network.js:207 src/prefs/gpu.js:203 src/prefs/processors.js:129
+msgid "Icon Color"
+msgstr "Couleur de l’icône"
+
+#: src/prefs/sensors.js:134 src/prefs/memory.js:139 src/prefs/storage.js:236
+#: src/prefs/network.js:208 src/prefs/gpu.js:204 src/prefs/processors.js:130
+msgid "Icon Alert Color"
+msgstr "Couleur d’alerte de l’icône"
+
+#: src/prefs/sensors.js:136 src/prefs/memory.js:141 src/prefs/storage.js:238
+#: src/prefs/network.js:210 src/prefs/gpu.js:206 src/prefs/processors.js:132
+msgid "Icon Size"
+msgstr "Taille de l’icône"
+
+#: src/prefs/sensors.js:137 src/prefs/memory.js:142 src/prefs/storage.js:239
+#: src/prefs/network.js:211 src/prefs/visualization.js:132
+#: src/prefs/visualization.js:140 src/prefs/visualization.js:148
+#: src/prefs/gpu.js:207 src/prefs/processors.js:133
+msgid "Experimental feature: may require to disable/enable the extension."
+msgstr "Fonction expérimentale : peut nécessiter de désactiver puis réactiver l’extension."
+
+#: src/prefs/sensors.js:142 src/prefs/gpu.js:96
+msgid "None"
+msgstr "Aucun"
+
+#: src/prefs/sensors.js:153
+msgid "Sensor 1"
+msgstr "Capteur 1"
+
+#: src/prefs/sensors.js:156 src/prefs/sensors.js:173 src/prefs/sensors.js:187
+#: src/prefs/sensors.js:203 src/prefs/sensors.js:219 src/prefs/sensors.js:235
+#: src/prefs/sensors.js:251
+msgid "Source"
+msgstr "Source"
+
+#: src/prefs/sensors.js:161 src/prefs/sensors.js:178 src/prefs/sensors.js:197
+#: src/prefs/sensors.js:213 src/prefs/sensors.js:229 src/prefs/sensors.js:245
+#: src/prefs/sensors.js:261
+msgid "Value Digits"
+msgstr "Nombre de décimales"
+
+#: src/prefs/sensors.js:162 src/prefs/sensors.js:179 src/prefs/sensors.js:198
+#: src/prefs/sensors.js:214 src/prefs/sensors.js:230 src/prefs/sensors.js:246
+#: src/prefs/sensors.js:262
+msgid "Set -1 to auto. Number of digits after the decimal point."
+msgstr "Mettre -1 pour automatique. Nombre de chiffres après la virgule."
+
+#: src/prefs/sensors.js:165
+msgid "Sensor 2"
+msgstr "Capteur 2"
+
+#: src/prefs/sensors.js:168 src/prefs/storage.js:298 src/prefs/network.js:244
+msgid "Vertical"
+msgstr "Vertical"
+
+#: src/prefs/sensors.js:169 src/prefs/storage.js:299 src/prefs/network.js:245
+msgid "Horizontal"
+msgstr "Horizontal"
+
+#: src/prefs/sensors.js:171
+msgid "Sensor 2 Layout"
+msgstr "Disposition du capteur 2"
+
+#: src/prefs/sensors.js:183 src/prefs/memory.js:192 src/prefs/storage.js:305
+#: src/prefs/network.js:251 src/prefs/gpu.js:256 src/prefs/processors.js:182
+msgid "Tooltip"
+msgstr "Info-bulle"
+
+#: src/prefs/sensors.js:184 src/prefs/memory.js:193 src/prefs/storage.js:306
+#: src/prefs/network.js:252 src/prefs/gpu.js:257 src/prefs/processors.js:183
+msgid "Show Tooltip"
+msgstr "Afficher l’info-bulle"
+
+#: src/prefs/sensors.js:185
+msgid "Tooltip Sensor 1"
+msgstr "Info-bulle du capteur 1"
+
+#: src/prefs/sensors.js:192 src/prefs/sensors.js:208 src/prefs/sensors.js:224
+#: src/prefs/sensors.js:240 src/prefs/sensors.js:256
+msgid "Short Name"
+msgstr "Nom court"
+
+#: src/prefs/sensors.js:193 src/prefs/sensors.js:209 src/prefs/sensors.js:225
+#: src/prefs/sensors.js:241 src/prefs/sensors.js:257
+msgid "Short name to display in the tooltip."
+msgstr "Nom court à afficher dans l’info-bulle."
+
+#: src/prefs/sensors.js:201
+msgid "Tooltip Sensor 2"
+msgstr "Info-bulle du capteur 2"
+
+#: src/prefs/sensors.js:217
+msgid "Tooltip Sensor 3"
+msgstr "Info-bulle du capteur 3"
+
+#: src/prefs/sensors.js:233
+msgid "Tooltip Sensor 4"
+msgstr "Info-bulle du capteur 4"
+
+#: src/prefs/sensors.js:249
+msgid "Tooltip Sensor 5"
+msgstr "Info-bulle du capteur 5"
+
+#: src/prefs/sensors.js:270 src/prefs/memory.js:202 src/prefs/memory.js:204
+#: src/prefs/storage.js:316 src/prefs/storage.js:318 src/prefs/network.js:259
+#: src/prefs/network.js:274 src/prefs/gpu.js:266 src/prefs/processors.js:191
+#: src/prefs/processors.js:193 prefs.js:248 prefs.js:310 prefs.js:345
+#: prefs.js:380
+msgid "Menu"
+msgstr "Menu"
+
+#: src/prefs/sensors.js:275 src/prefs/gpu.js:271
+msgid "Empty for now"
+msgstr "Vide pour le moment"
+
+#: src/prefs/utility.js:36 src/prefs/utility.js:49 src/prefs/utility.js:52
+#: prefs.js:423
+msgid "Utility"
+msgstr "Utilitaires"
+
+#: src/prefs/utility.js:54 src/prefs/utility.js:58
+msgid "Export Settings"
+msgstr "Exporter les réglages"
+
+#: src/prefs/utility.js:55
+msgid "Warning: this will export all profiles."
+msgstr "Attention : tous les profils seront exportés."
+
+#: src/prefs/utility.js:69
+msgid "Save"
+msgstr "Enregistrer"
+
+#: src/prefs/utility.js:70 src/prefs/utility.js:103
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/prefs/utility.js:88 src/prefs/utility.js:92
+msgid "Import Settings"
+msgstr "Importer les réglages"
+
+#: src/prefs/utility.js:89
+msgid "Warning: this will overwrite all profiles."
+msgstr "Attention : tous les profils seront écrasés."
+
+#: src/prefs/utility.js:102
+msgid "Open"
+msgstr "Ouvrir"
+
+#: src/prefs/utility.js:128 src/prefs/utility.js:132
+msgid "Reset Settings"
+msgstr "Réinitialiser les réglages"
+
+#: src/prefs/utility.js:129
+msgid "Warning: this will reset all profiles."
+msgstr "Attention : tous les profils seront réinitialisés."
+
+#: src/prefs/utility.js:133
+msgid "Are you sure you want to reset all preferences?"
+msgstr "Voulez-vous vraiment réinitialiser toutes les préférences ?"
+
+#: src/prefs/utility.js:148
+msgid "Debug Mode"
+msgstr "Mode débogage"
+
+#: src/prefs/utility.js:149
+msgid ""
+"Warning: may affect performance, use only if you know what you are doing."
+msgstr "Attention : peut affecter les performances, à n’utiliser que si vous savez ce que vous faites."
+
+#: src/prefs/utility.js:152
+msgid "Subprocess"
+msgstr "Sous-processus"
+
+#: src/prefs/utility.js:154
+msgid "Legacy Subprocess"
+msgstr "Sous-processus hérité"
+
+#: src/prefs/utility.js:155
+msgid ""
+"Use the legacy subprocess backend instead of posix_spawn().\n"
+"Enable only if you experience issues with the preferred posix_spawn() "
+"backend."
+msgstr "Utilise l’ancien moteur de sous-processus au lieu de posix_spawn().\nÀ activer uniquement en cas de problème avec posix_spawn(), le moteur recommandé."
+
+#: src/prefs/utility.js:159
+msgid "Experimental Features"
+msgstr "Fonctions expérimentales"
+
+#: src/prefs/memory.js:41 src/prefs/memory.js:54 src/prefs/memory.js:67
+#: src/prefs/memory.js:82 src/prefs/memory.js:205 src/memory/memoryMenu.js:35
+#: prefs.js:284
+msgid "Memory"
+msgstr "Mémoire"
+
+#: src/prefs/memory.js:86
+msgid "kB (as kiB)"
+msgstr "ko (comme kio)"
+
+#: src/prefs/memory.js:87
+msgid "kB (as KB)"
+msgstr "ko (comme Ko)"
+
+#: src/prefs/memory.js:88
+msgid "kiB"
+msgstr "kio"
+
+#: src/prefs/memory.js:89
+msgid "KiB"
+msgstr "Kio"
+
+#: src/prefs/memory.js:90
+msgid "KB"
+msgstr "Ko"
+
+#: src/prefs/memory.js:91
+msgid "k (as kB)"
+msgstr "k (comme ko)"
+
+#: src/prefs/memory.js:92
+msgid "Ki (as Ki)"
+msgstr "Ki (comme Ki)"
+
+#: src/prefs/memory.js:94 src/prefs/storage.js:100 src/prefs/network.js:100
+msgid "Data Unit"
+msgstr "Unité de données"
+
+#: src/prefs/memory.js:98
+msgid "Used = Total - Free - Buffers - Cached"
+msgstr "Utilisée = Total - Libre - Tampons - Cache"
+
+#: src/prefs/memory.js:100
+msgid "Used = Total - Free"
+msgstr "Utilisée = Total - Libre"
+
+#: src/prefs/memory.js:101
+msgid "Used = Total - Available"
+msgstr "Utilisée = Total - Disponible"
+
+#: src/prefs/memory.js:102
+msgid "Used = Active"
+msgstr "Utilisée = Active"
+
+#: src/prefs/memory.js:104
+msgid "Used Memory"
+msgstr "Mémoire utilisée"
+
+#: src/prefs/memory.js:111
+msgid "Memory Usage"
+msgstr "Utilisation de la mémoire"
+
+#: src/prefs/memory.js:117 src/prefs/storage.js:209 src/prefs/processors.js:103
+#: src/network/networkMenu.js:164 src/network/networkMenu.js:343
+#: src/gpu/gpuMenuComponent.js:343 src/gpu/gpuMenuComponent.js:1275
+msgid "Top Processes"
+msgstr "Principaux processus"
+
+#: src/prefs/memory.js:133
+msgid "Set icon name (ie: 'memory-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « memory-symbolic »)"
+
+#: src/prefs/memory.js:146 src/prefs/memory.js:194 src/prefs/storage.js:251
+msgid "Usage Percentage"
+msgstr "Pourcentage d’utilisation"
+
+#: src/prefs/memory.js:147
+msgid "Show Usage Percentage"
+msgstr "Afficher le pourcentage d’utilisation"
+
+#: src/prefs/memory.js:149 src/prefs/memory.js:160 src/prefs/storage.js:254
+#: src/prefs/storage.js:265 src/prefs/gpu.js:215 src/prefs/gpu.js:237
+#: src/prefs/processors.js:141
+msgid "Icon Alert"
+msgstr "Alerte de l’icône"
+
+#: src/prefs/memory.js:150
+msgid "Set 0 to disable. Value is percentage of ram usage."
+msgstr "Mettre 0 pour désactiver. La valeur est le pourcentage d’utilisation de la RAM."
+
+#: src/prefs/memory.js:153 src/prefs/memory.js:195 src/prefs/storage.js:258
+msgid "Usage Value"
+msgstr "Valeur d’utilisation"
+
+#: src/prefs/memory.js:154
+msgid "Show Usage Value"
+msgstr "Afficher la valeur d’utilisation"
+
+#: src/prefs/memory.js:155 src/prefs/storage.js:260
+msgid "Usage Value Max Number of Figures"
+msgstr "Nombre maximal de chiffres de la valeur d’utilisation"
+
+#: src/prefs/memory.js:156 src/prefs/memory.js:196 src/prefs/storage.js:261
+msgid "Free Value"
+msgstr "Valeur libre"
+
+#: src/prefs/memory.js:157
+msgid "Show Free Value"
+msgstr "Afficher la valeur libre"
+
+#: src/prefs/memory.js:158 src/prefs/storage.js:263
+msgid "Free Value Max Number of Figures"
+msgstr "Nombre maximal de chiffres de la valeur libre"
+
+#: src/prefs/memory.js:161
+msgid "Set 0 to disable. Value is free MB of ram."
+msgstr "Mettre 0 pour désactiver. La valeur est la quantité de RAM libre en Mo."
+
+#: src/prefs/memory.js:164 src/prefs/processors.js:153
+msgid "History Graph"
+msgstr "Graphique historique"
+
+#: src/prefs/memory.js:165 src/prefs/processors.js:154
+msgid "Show History Graph"
+msgstr "Afficher le graphique historique"
+
+#: src/prefs/memory.js:167 src/prefs/memory.js:181 src/prefs/storage.js:247
+#: src/prefs/visualization.js:81 src/prefs/gpu.js:222 src/prefs/gpu.js:244
+#: src/prefs/processors.js:156 src/prefs/processors.js:171
+msgid "Main Color"
+msgstr "Couleur principale"
+
+#: src/prefs/memory.js:168 src/prefs/memory.js:182
+msgid "<b>Used</b> memory color."
+msgstr "Couleur de la mémoire <b>utilisée</b>."
+
+#: src/prefs/memory.js:171 src/prefs/memory.js:206 src/prefs/processors.js:160
+#: src/prefs/processors.js:196
+msgid "History Graph Breakdown"
+msgstr "Détail du graphique historique"
+
+#: src/prefs/memory.js:173 src/prefs/memory.js:187
+msgid "Alt Color"
+msgstr "Couleur secondaire"
+
+#: src/prefs/memory.js:174 src/prefs/memory.js:188
+msgid "<b>Allocated <u>unused</u></b> memory color."
+msgstr "Couleur de la mémoire <b>allouée <u>inutilisée</u></b>."
+
+#: src/prefs/memory.js:177 src/prefs/gpu.js:226 src/prefs/gpu.js:248
+#: src/prefs/processors.js:166
+msgid "History Graph Width"
+msgstr "Largeur du graphique historique"
+
+#: src/prefs/memory.js:178 src/prefs/processors.js:167
+msgid "Realtime Bar"
+msgstr "Barre en temps réel"
+
+#: src/prefs/memory.js:179 src/prefs/processors.js:168
+msgid "Show Realtime Bar"
+msgstr "Afficher la barre en temps réel"
+
+#: src/prefs/memory.js:185 src/prefs/processors.js:175
+msgid "Realtime Bar Breakdown"
+msgstr "Détail de la barre en temps réel"
+
+#: src/prefs/memory.js:207 src/memory/memoryMenu.js:331
+msgid "Swap"
+msgstr "Swap"
+
+#: src/prefs/memory.js:209
+msgid "Swap Bar Color"
+msgstr "Couleur de la barre de swap"
+
+#: src/prefs/memory.js:210
+msgid "Swap bar main color."
+msgstr "Couleur principale de la barre de swap."
+
+#: src/prefs/about.js:32 src/prefs/about.js:45 prefs.js:431
+msgid "About"
+msgstr "À propos"
+
+#: src/prefs/about.js:48 src/network/networkMenu.js:962
+msgid "Info"
+msgstr "Infos"
+
+#: src/prefs/about.js:57
+msgid "Version"
+msgstr "Version"
+
+#: src/prefs/about.js:58
+msgid "GitHub"
+msgstr "GitHub"
+
+#: src/prefs/about.js:59
+msgid "Changelog"
+msgstr "Journal des modifications"
+
+#: src/prefs/about.js:60
+msgid "Roadmap"
+msgstr "Feuille de route"
+
+#: src/prefs/about.js:61
+msgid "Report a bug or suggest new feature"
+msgstr "Signaler un bogue ou suggérer une fonction"
+
+#: src/prefs/about.js:62
+msgid "GNOME Extensions page"
+msgstr "Page des extensions GNOME"
+
+#: src/prefs/storage.js:43 src/prefs/storage.js:56 src/prefs/storage.js:69
+#: src/prefs/storage.js:84 src/storage/storageMenu.js:40 prefs.js:319
+msgid "Storage"
+msgstr "Stockage"
+
+#: src/prefs/storage.js:88 src/prefs/network.js:88
+msgid "kB/s"
+msgstr "ko/s"
+
+#: src/prefs/storage.js:89 src/prefs/network.js:89
+msgid "KiB/s"
+msgstr "Kio/s"
+
+#: src/prefs/storage.js:90 src/prefs/network.js:90
+msgid "kb/s"
+msgstr "kb/s"
+
+#: src/prefs/storage.js:91 src/prefs/network.js:91
+msgid "Kibit/s"
+msgstr "Kibit/s"
+
+#: src/prefs/storage.js:92 src/prefs/network.js:92
+msgid "kBps"
+msgstr "kops"
+
+#: src/prefs/storage.js:93 src/prefs/network.js:93
+msgid "KiBps"
+msgstr "Kiops"
+
+#: src/prefs/storage.js:94 src/prefs/network.js:94
+msgid "Kibps"
+msgstr "Kibps"
+
+#: src/prefs/storage.js:95 src/prefs/network.js:95
+msgid "kbps"
+msgstr "kbps"
+
+#: src/prefs/storage.js:96 src/prefs/network.js:96
+msgid "Kibitps"
+msgstr "Kibitps"
+
+#: src/prefs/storage.js:97 src/prefs/network.js:97
+msgid "k (as kB/s)"
+msgstr "k (comme ko/s)"
+
+#: src/prefs/storage.js:98 src/prefs/network.js:98
+msgid "Ki (as KiB/s)"
+msgstr "Ki (comme Kio/s)"
+
+#: src/prefs/storage.js:129 src/prefs/storage.js:243
+msgid "Main Disk"
+msgstr "Disque principal"
+
+#: src/prefs/storage.js:130
+msgid "Ignored Storage Devices"
+msgstr "Périphériques de stockage ignorés"
+
+#: src/prefs/storage.js:132 src/prefs/network.js:103
+msgid "Regex"
+msgstr "Regex"
+
+#: src/prefs/storage.js:133
+msgid "Devices matching this regex will be ignored."
+msgstr "Les périphériques correspondant à cette regex seront ignorés."
+
+#: src/prefs/storage.js:135 src/prefs/network.js:106
+msgid "Leave empty to disable. Usage example: "
+msgstr "Laisser vide pour désactiver. Exemple d’utilisation : "
+
+#: src/prefs/storage.js:147 src/prefs/storage.js:181 src/prefs/network.js:116
+#: src/prefs/network.js:142 src/memory/memoryMenu.js:218
+msgid "Active"
+msgstr "Actif"
+
+#: src/prefs/storage.js:147 src/prefs/storage.js:173 src/prefs/network.js:116
+#: src/prefs/network.js:134
+msgid "Ignored"
+msgstr "Ignoré"
+
+#: src/prefs/storage.js:149
+msgid "Main"
+msgstr "Principal"
+
+#: src/prefs/storage.js:166
+msgid "Main disk cannot be ignored"
+msgstr "Le disque principal ne peut pas être ignoré"
+
+#: src/prefs/storage.js:204
+msgid "Storage Usage"
+msgstr "Utilisation du stockage"
+
+#: src/prefs/storage.js:214
+msgid "Storage IO"
+msgstr "E/S du stockage"
+
+#: src/prefs/storage.js:230
+msgid "Set icon name (ie: 'drive-harddisk-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « drive-harddisk-symbolic »)"
+
+#: src/prefs/storage.js:244
+msgid "Usage Bar"
+msgstr "Barre d’utilisation"
+
+#: src/prefs/storage.js:245
+msgid "Show Main Disk Usage Bar"
+msgstr "Afficher la barre d’utilisation du disque principal"
+
+#: src/prefs/storage.js:248
+msgid "<b>Used</b> storage color."
+msgstr "Couleur de l’espace <b>utilisé</b>."
+
+#: src/prefs/storage.js:252
+msgid "Show Main Disk Usage Percentage"
+msgstr "Afficher le pourcentage d’utilisation du disque principal"
+
+#: src/prefs/storage.js:255
+msgid "Set 0 to disable. Value is percentage of disk usage."
+msgstr "Mettre 0 pour désactiver. La valeur est le pourcentage d’utilisation du disque."
+
+#: src/prefs/storage.js:259
+msgid "Show Main Disk Usage Value"
+msgstr "Afficher la valeur d’utilisation du disque principal"
+
+#: src/prefs/storage.js:262
+msgid "Show Main Disk Free Value"
+msgstr "Afficher la valeur libre du disque principal"
+
+#: src/prefs/storage.js:266
+msgid "Set 0 to disable. Value is free MB of storage."
+msgstr "Mettre 0 pour désactiver. La valeur est l’espace libre en Mo."
+
+#: src/prefs/storage.js:269 src/prefs/network.js:215
+msgid "IO"
+msgstr "E/S"
+
+#: src/prefs/storage.js:270 src/prefs/network.js:216
+msgid "Realtime IO Bar"
+msgstr "Barre d’E/S en temps réel"
+
+#: src/prefs/storage.js:271 src/prefs/network.js:217
+msgid "Show Realtime IO Bar"
+msgstr "Afficher la barre d’E/S en temps réel"
+
+#: src/prefs/storage.js:273 src/prefs/storage.js:285 src/prefs/storage.js:321
+msgid "Read Color"
+msgstr "Couleur de lecture"
+
+#: src/prefs/storage.js:274
+msgid "<b>Read</b> IO Bar color."
+msgstr "Couleur de la barre d’E/S en <b>lecture</b>."
+
+#: src/prefs/storage.js:278 src/prefs/storage.js:290 src/prefs/storage.js:326
+msgid "Write Color"
+msgstr "Couleur d’écriture"
+
+#: src/prefs/storage.js:279
+msgid "<b>Write</b> IO Bar color."
+msgstr "Couleur de la barre d’E/S en <b>écriture</b>."
+
+#: src/prefs/storage.js:282 src/prefs/network.js:228
+msgid "IO History Graph"
+msgstr "Graphique historique des E/S"
+
+#: src/prefs/storage.js:283 src/prefs/network.js:229
+msgid "Show IO History Graph"
+msgstr "Afficher le graphique historique des E/S"
+
+#: src/prefs/storage.js:286
+msgid "<b>Read</b> IO History Graph color."
+msgstr "Couleur du graphique historique des E/S en <b>lecture</b>."
+
+#: src/prefs/storage.js:291
+msgid "<b>Write</b> IO History Graph color."
+msgstr "Couleur du graphique historique des E/S en <b>écriture</b>."
+
+#: src/prefs/storage.js:294 src/prefs/network.js:240
+msgid "IO History Graph Width"
+msgstr "Largeur du graphique historique des E/S"
+
+#: src/prefs/storage.js:295 src/prefs/storage.js:310 src/prefs/network.js:241
+#: src/prefs/network.js:253
+msgid "IO Speed"
+msgstr "Débit d’E/S"
+
+#: src/prefs/storage.js:296 src/prefs/network.js:242
+msgid "Show IO Speed"
+msgstr "Afficher le débit d’E/S"
+
+#: src/prefs/storage.js:301 src/prefs/network.js:247
+msgid "IO Speed Layout"
+msgstr "Disposition du débit d’E/S"
+
+#: src/prefs/storage.js:302 src/prefs/network.js:248
+msgid "IO Speed Max Number of Figures"
+msgstr "Nombre maximal de chiffres du débit d’E/S"
+
+#: src/prefs/storage.js:303 src/prefs/network.js:249
+msgid "IO Speed Threshold"
+msgstr "Seuil du débit d’E/S"
+
+#: src/prefs/storage.js:303 src/prefs/network.js:249
+msgid "in kB/s"
+msgstr "en ko/s"
+
+#: src/prefs/storage.js:307
+msgid "Main Disk Usage Percentage"
+msgstr "Pourcentage d’utilisation du disque principal"
+
+#: src/prefs/storage.js:308
+msgid "Main Disk Usage Value"
+msgstr "Valeur d’utilisation du disque principal"
+
+#: src/prefs/storage.js:309
+msgid "Main Disk Free Value"
+msgstr "Valeur libre du disque principal"
+
+#: src/prefs/storage.js:319 src/prefs/network.js:275
+msgid "IO Arrows"
+msgstr "Flèches d’E/S"
+
+#: src/prefs/storage.js:322
+msgid "<b>Read</b> IO arrow color."
+msgstr "Couleur de la flèche d’E/S en <b>lecture</b>."
+
+#: src/prefs/storage.js:327
+msgid "<b>Write</b> IO arrow color."
+msgstr "Couleur de la flèche d’E/S en <b>écriture</b>."
+
+#: src/prefs/storage.js:330 src/storage/storageMenu.js:322
+msgid "Devices"
+msgstr "Périphériques"
+
+#: src/prefs/storage.js:332
+msgid "Device Usage Bar Color"
+msgstr "Couleur de la barre d’utilisation du périphérique"
+
+#: src/prefs/prefsUtils.js:700
+msgid "Move up"
+msgstr "Monter"
+
+#: src/prefs/prefsUtils.js:719
+msgid "Move down"
+msgstr "Descendre"
+
+#: src/prefs/profiles.js:36 src/prefs/profiles.js:49
+#: src/profiles/profilesMenu.js:38 prefs.js:189
+msgid "Profiles"
+msgstr "Profils"
+
+#: src/prefs/profiles.js:62
+msgid "Current profile"
+msgstr "Profil actuel"
+
+#: src/prefs/profiles.js:98
+msgid "Rename profile"
+msgstr "Renommer le profil"
+
+#: src/prefs/profiles.js:110
+msgid "Apply"
+msgstr "Appliquer"
+
+#: src/prefs/profiles.js:133
+msgid "Reset profile"
+msgstr "Réinitialiser le profil"
+
+#: src/prefs/profiles.js:134
+msgid "Warning: this will reset the current profile to default settings."
+msgstr "Attention : le profil actuel sera remis aux réglages par défaut."
+
+#: src/prefs/profiles.js:137
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#: src/prefs/profiles.js:147
+msgid "Clone profile"
+msgstr "Cloner le profil"
+
+#: src/prefs/profiles.js:148
+msgid "Create a copy of the current profile."
+msgstr "Créer une copie du profil actuel."
+
+#: src/prefs/profiles.js:151
+msgid "Clone"
+msgstr "Cloner"
+
+#: src/prefs/profiles.js:176
+msgid "Delete profile"
+msgstr "Supprimer le profil"
+
+#: src/prefs/profiles.js:177
+msgid "Warning: this operation is irreversible."
+msgstr "Attention : cette opération est irréversible."
+
+#: src/prefs/profiles.js:180
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/prefs/welcome.js:33
+msgid "Welcome"
+msgstr "Bienvenue"
+
+#: src/prefs/welcome.js:46 src/prefs/network.js:261
+msgid "Dependencies"
+msgstr "Dépendances"
+
+#: src/prefs/welcome.js:52
+msgid "Cannot access /proc/stat: this extension will not work!"
+msgstr "Impossible d’accéder à /proc/stat : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:57
+msgid "Cannot access /proc/cpuinfo: this extension will not work!"
+msgstr "Impossible d’accéder à /proc/cpuinfo : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:62
+msgid "Cannot access /proc/meminfo: this extension will not work!"
+msgstr "Impossible d’accéder à /proc/meminfo : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:67
+msgid "Cannot access /proc/diskstats: this extension will not work!"
+msgstr "Impossible d’accéder à /proc/diskstats : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:72
+msgid "Cannot access /proc/net/dev: this extension will not work!"
+msgstr "Impossible d’accéder à /proc/net/dev : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:77
+msgid ""
+"Cannot access /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq: some "
+"features will be disabled!"
+msgstr "Impossible d’accéder à /sys/devices/system/cpu/cpu*/cpufreq/scaling_cur_freq : certaines fonctions seront désactivées !"
+
+#: src/prefs/welcome.js:82
+msgid "Cannot access 'ps': this extension will not work!"
+msgstr "Impossible d’accéder à « ps » : l’extension ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:87
+msgid "'lscpu' not installed: some features will be disabled!"
+msgstr "« lscpu » n’est pas installé : certaines fonctions seront désactivées !"
+
+#: src/prefs/welcome.js:92
+msgid "'lspci' not installed: some features will be disabled!"
+msgstr "« lspci » n’est pas installé : certaines fonctions seront désactivées !"
+
+#: src/prefs/welcome.js:97
+msgid "'lsblk' not installed: some features will be disabled!"
+msgstr "« lsblk » n’est pas installé : certaines fonctions seront désactivées !"
+
+#: src/prefs/welcome.js:102
+msgid "'NetHogs' not installed: some optional features will be disabled!"
+msgstr "« NetHogs » n’est pas installé : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:107
+msgid "'iproute2' not installed: some features will be disabled!"
+msgstr "« iproute2 » n’est pas installé : certaines fonctions seront désactivées !"
+
+#: src/prefs/welcome.js:112
+msgid ""
+"'iwconfig' and 'iw' not installed: install one of them to enable wireless "
+"network info!"
+msgstr "« iwconfig » et « iw » ne sont pas installés : installez-en un pour activer les infos du réseau sans fil !"
+
+#: src/prefs/welcome.js:117
+msgid "'iotop' not installed: some optional features will be disabled!"
+msgstr "« iotop » n’est pas installé : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:122
+msgid ""
+"AMD GPU detected but 'amdgpu_top' not installed: some optional features will "
+"be disabled!"
+msgstr "GPU AMD détecté, mais « amdgpu_top » n’est pas installé : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:128
+msgid ""
+"NVidia GPU detected but 'nvidia-smi' not installed: some optional features "
+"will be disabled!"
+msgstr "GPU NVIDIA détecté, mais « nvidia-smi » n’est pas installé : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:134
+msgid ""
+"Intel GPU detected but 'intel_gpu_top' not installed: some optional features "
+"will be disabled!"
+msgstr "GPU Intel détecté, mais « intel_gpu_top » n’est pas installé : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:140
+msgid ""
+"Intel GPU detected but 'intel_gpu_top' can't access the GPU counters: some "
+"optional features will be disabled!"
+msgstr "GPU Intel détecté, mais « intel_gpu_top » ne peut pas accéder aux compteurs du GPU : certaines fonctions facultatives seront désactivées !"
+
+#: src/prefs/welcome.js:147
+msgid "Cannot access /sys/class/hwmon: sensors monitoring will not work!"
+msgstr "Impossible d’accéder à /sys/class/hwmon : la surveillance des capteurs ne fonctionnera pas !"
+
+#: src/prefs/welcome.js:150
+msgid "Checking GTop dependency..."
+msgstr "Vérification de la dépendance GTop…"
+
+#: src/prefs/welcome.js:154 src/prefs/welcome.js:164
+msgid ""
+"'GTop' not installed, some optional features will be disabled! For a better "
+"experience and performance, install it from your package manager."
+msgstr "« GTop » n’est pas installé, certaines fonctions facultatives seront désactivées ! Pour de meilleures performances, installez-le depuis votre gestionnaire de paquets."
+
+#: src/prefs/welcome.js:158
+msgid "'GTop' successfully detected and added to Data Sources list."
+msgstr "« GTop » a été détecté et ajouté à la liste des sources de données."
+
+#: src/prefs/welcome.js:177
+msgid "All other dependencies are met!"
+msgstr "Toutes les autres dépendances sont satisfaites !"
+
+#: src/prefs/welcome.js:184
+msgid "Support Us"
+msgstr "Soutenez-nous"
+
+#: src/prefs/welcome.js:185
+msgid "Support us on Ko-Fi"
+msgstr "Soutenez-nous sur Ko-fi"
+
+#: src/prefs/welcome.js:186
+msgid "Buy us a coffee"
+msgstr "Offrez-nous un café"
+
+#: src/prefs/welcome.js:187
+msgid "Become a patron"
+msgstr "Devenez mécène"
+
+#: src/prefs/network.js:43 src/prefs/network.js:56 src/prefs/network.js:69
+#: src/prefs/network.js:84 src/network/networkMenu.js:44 prefs.js:354
+msgid "Network"
+msgstr "Réseau"
+
+#: src/prefs/network.js:101
+msgid "Ignored Network Interfaces"
+msgstr "Interfaces réseau ignorées"
+
+#: src/prefs/network.js:104
+msgid "Interfaces matching this regex will be ignored."
+msgstr "Les interfaces correspondant à cette regex seront ignorées."
+
+#: src/prefs/network.js:165
+msgid "Network IO"
+msgstr "E/S réseau"
+
+#: src/prefs/network.js:170
+msgid "Network Top Processes"
+msgstr "Principaux processus réseau"
+
+#: src/prefs/network.js:172
+msgid "Public IPv4 Address"
+msgstr "Adresse IPv4 publique"
+
+#: src/prefs/network.js:173 src/prefs/network.js:178
+msgid "Set to empty to disable. Address will be regex matched."
+msgstr "Laisser vide pour désactiver. L’adresse sera comparée à la regex."
+
+#: src/prefs/network.js:177
+msgid "Public IPv6 Address"
+msgstr "Adresse IPv6 publique"
+
+#: src/prefs/network.js:186
+msgid "Wireless Info"
+msgstr "Infos sans fil"
+
+#: src/prefs/network.js:202
+msgid "Set icon name (ie: 'network-wired-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « network-wired-symbolic »)"
+
+#: src/prefs/network.js:219 src/prefs/network.js:231 src/prefs/network.js:277
+msgid "Upload Color"
+msgstr "Couleur d’envoi"
+
+#: src/prefs/network.js:220
+msgid "<b>Upload</b> IO Bar color."
+msgstr "Couleur de la barre d’E/S en <b>envoi</b>."
+
+#: src/prefs/network.js:224 src/prefs/network.js:236 src/prefs/network.js:282
+msgid "Download Color"
+msgstr "Couleur de réception"
+
+#: src/prefs/network.js:225
+msgid "<b>Download</b> IO Bar color."
+msgstr "Couleur de la barre d’E/S en <b>réception</b>."
+
+#: src/prefs/network.js:232
+msgid "<b>Upload</b> IO History Graph color."
+msgstr "Couleur du graphique historique des E/S en <b>envoi</b>."
+
+#: src/prefs/network.js:237
+msgid "<b>Download</b> IO History Graph color."
+msgstr "Couleur du graphique historique des E/S en <b>réception</b>."
+
+#: src/prefs/network.js:263
+msgid ""
+"'NetHogs' not installed or not configured appopriately: you won't be able to "
+"monitor process network activity! Check the documentation for more "
+"information."
+msgstr "« NetHogs » n’est pas installé ou mal configuré : vous ne pourrez pas surveiller l’activité réseau des processus ! Consultez la documentation pour plus d’informations."
+
+#: src/prefs/network.js:278
+msgid "<b>Upload</b> IO arrow color."
+msgstr "Couleur de la flèche d’E/S en <b>envoi</b>."
+
+#: src/prefs/network.js:283
+msgid "<b>Download</b> IO arrow color."
+msgstr "Couleur de la flèche d’E/S en <b>réception</b>."
+
+#: src/prefs/visualization.js:40 src/prefs/visualization.js:53
+#: src/prefs/visualization.js:56 prefs.js:205
+msgid "Visualization"
+msgstr "Affichage"
+
+#: src/prefs/visualization.js:57
+msgid "Theme"
+msgstr "Thème"
+
+#: src/prefs/visualization.js:59
+msgid "Dark"
+msgstr "Sombre"
+
+#: src/prefs/visualization.js:60
+msgid "Light"
+msgstr "Clair"
+
+#: src/prefs/visualization.js:63
+msgid "Shell TOPBAR Theme Style"
+msgstr "Style du thème de la BARRE du shell"
+
+#: src/prefs/visualization.js:64
+msgid ""
+"Set to \"Dark\" or \"Light\" based on your shell TOPBAR theme to improve "
+"readability."
+msgstr "Choisissez « Sombre » ou « Clair » selon le thème de la BARRE de votre shell pour améliorer la lisibilité."
+
+#: src/prefs/visualization.js:68
+msgid "Top"
+msgstr "Haut"
+
+#: src/prefs/visualization.js:69
+msgid "Bottom"
+msgstr "Bas"
+
+#: src/prefs/visualization.js:70 src/prefs/visualization.js:105
+msgid "Left"
+msgstr "Gauche"
+
+#: src/prefs/visualization.js:71 src/prefs/visualization.js:107
+msgid "Right"
+msgstr "Droite"
+
+#: src/prefs/visualization.js:74
+msgid "Shell TOPBAR/DASH/PANEL Position"
+msgstr "Position de la BARRE/du DASH/du PANNEAU du shell"
+
+#: src/prefs/visualization.js:75
+msgid ""
+"Set this if you moved your shell to another position to improve the layout."
+msgstr "À définir si vous avez déplacé votre shell, pour améliorer la disposition."
+
+#: src/prefs/visualization.js:77
+msgid "Disable/Enable the extension to apply changes."
+msgstr "Désactivez puis réactivez l’extension pour appliquer les changements."
+
+#: src/prefs/visualization.js:82 src/prefs/visualization.js:93
+msgid "This is an utility rather than a setting."
+msgstr "C’est un utilitaire plutôt qu’un réglage."
+
+#: src/prefs/visualization.js:84
+msgid "Changing this will just replace all main colors."
+msgstr "Cela remplacera simplement toutes les couleurs principales."
+
+#: src/prefs/visualization.js:92 src/prefs/processors.js:162
+#: src/prefs/processors.js:177
+msgid "Secondary Color"
+msgstr "Couleur secondaire"
+
+#: src/prefs/visualization.js:95
+msgid "Changing this will just replace all secondary colors."
+msgstr "Cela remplacera simplement toutes les couleurs secondaires."
+
+#: src/prefs/visualization.js:102
+msgid "Show 0 instead of -"
+msgstr "Afficher 0 au lieu de -"
+
+#: src/prefs/visualization.js:103
+msgid "Panel Box"
+msgstr "Zone de la barre"
+
+#: src/prefs/visualization.js:106
+msgid "Center"
+msgstr "Centre"
+
+#: src/prefs/visualization.js:109
+msgid "Position"
+msgstr "Position"
+
+#: src/prefs/visualization.js:110
+msgid "Order"
+msgstr "Ordre"
+
+#: src/prefs/visualization.js:112
+msgid "Left Margin"
+msgstr "Marge gauche"
+
+#: src/prefs/visualization.js:113 src/prefs/visualization.js:119
+msgid "Experimental feature: may not function properly."
+msgstr "Fonction expérimentale : peut ne pas fonctionner correctement."
+
+#: src/prefs/visualization.js:118
+msgid "Right Margin"
+msgstr "Marge droite"
+
+#: src/prefs/visualization.js:123
+msgid "Headers"
+msgstr "En-têtes"
+
+#: src/prefs/visualization.js:125
+msgid "Startup Delay (seconds)"
+msgstr "Délai de démarrage (secondes)"
+
+#: src/prefs/visualization.js:126
+msgid "Increase if the extension is not properly formatted on startup."
+msgstr "À augmenter si l’extension est mal mise en forme au démarrage."
+
+#: src/prefs/visualization.js:131
+msgid "Headers Height"
+msgstr "Hauteur des en-têtes"
+
+#: src/prefs/visualization.js:134
+msgid "Set between 15 and 80 to enable height override"
+msgstr "Entre 15 et 80 pour remplacer la hauteur"
+
+#: src/prefs/visualization.js:139
+msgid "Headers Font"
+msgstr "Police des en-têtes"
+
+#: src/prefs/visualization.js:142
+msgid "Set to empty to disable font override"
+msgstr "Laisser vide pour ne pas remplacer la police"
+
+#: src/prefs/visualization.js:147
+msgid "Headers Font Size"
+msgstr "Taille de police des en-têtes"
+
+#: src/prefs/visualization.js:150
+msgid "Set to 0 to disable size override"
+msgstr "Mettre 0 pour ne pas remplacer la taille"
+
+#: src/prefs/visualization.js:154
+msgid "Compact Mode"
+msgstr "Mode compact"
+
+#: src/prefs/visualization.js:155
+msgid "Enable Compact Mode"
+msgstr "Activer le mode compact"
+
+#: src/prefs/visualization.js:157
+msgid "Click & Hover"
+msgstr "Clic et survol"
+
+#: src/prefs/visualization.js:158
+msgid "Click"
+msgstr "Clic"
+
+#: src/prefs/visualization.js:159
+msgid "Hover"
+msgstr "Survol"
+
+#: src/prefs/visualization.js:162
+msgid "Compact Mode Activation"
+msgstr "Activation du mode compact"
+
+#: src/prefs/visualization.js:163
+msgid "Hover will not work for Panel Box Position \"Center\"."
+msgstr "Le survol ne fonctionne pas avec la zone de la barre « Centre »."
+
+#: src/prefs/visualization.js:166
+msgid "Start Expanded"
+msgstr "Démarrer déployé"
+
+#: src/prefs/visualization.js:168
+msgid "Compact Icon Name"
+msgstr "Nom de l’icône compacte"
+
+#: src/prefs/visualization.js:169
+msgid "Set icon name (ie: 'arrow-left-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « arrow-left-symbolic »)"
+
+#: src/prefs/visualization.js:175
+msgid "Expanded Icon Name"
+msgstr "Nom de l’icône déployée"
+
+#: src/prefs/visualization.js:176
+msgid "Set icon name (ie: 'arrow-right-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « arrow-right-symbolic »)"
+
+#: src/prefs/visualization.js:182
+msgid "Monitor Ordering"
+msgstr "Ordre des moniteurs"
+
+#: src/prefs/gpu.js:42 src/prefs/gpu.js:55 src/prefs/gpu.js:68
+#: src/prefs/gpu.js:111 src/prefs/processors.js:199 src/gpu/gpuMenu.js:29
+#: src/gpu/gpuMenuComponent.js:49 prefs.js:257
+msgid "GPU"
+msgstr "GPU"
+
+#: src/prefs/gpu.js:86
+msgid "Showing GPU info in the panel requires continuous GPU monitoring."
+msgstr "Afficher les infos du GPU dans la barre nécessite une surveillance continue du GPU."
+
+#: src/prefs/gpu.js:90
+msgid "Hint: You can instead choose to show GPU stats in Processors' menu."
+msgstr "Astuce : vous pouvez plutôt afficher les stats du GPU dans le menu des processeurs."
+
+#: src/prefs/gpu.js:109
+msgid "Main GPU"
+msgstr "GPU principal"
+
+#: src/prefs/gpu.js:109
+msgid "May require a restart."
+msgstr "Peut nécessiter un redémarrage."
+
+#: src/prefs/gpu.js:118
+msgid "Monitoring of this GPU is not supported or a dependency is missing."
+msgstr "La surveillance de ce GPU n’est pas prise en charge ou une dépendance est manquante."
+
+#: src/prefs/gpu.js:175
+msgid "Monitor"
+msgstr "Moniteur"
+
+#: src/prefs/gpu.js:198
+msgid "Set icon name (ie: 'gpu-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « gpu-symbolic »)"
+
+#: src/prefs/gpu.js:212 src/prefs/gpu.js:258
+msgid "Activity Percentage"
+msgstr "Pourcentage d’activité"
+
+#: src/prefs/gpu.js:213
+msgid "Show Activity Percentage"
+msgstr "Afficher le pourcentage d’activité"
+
+#: src/prefs/gpu.js:216
+msgid "Set 0 to disable. Value is percentage of total GPU Activity usage."
+msgstr "Mettre 0 pour désactiver. La valeur est le pourcentage d’utilisation totale du GPU."
+
+#: src/prefs/gpu.js:219
+msgid "Activity History Graph"
+msgstr "Graphique historique de l’activité"
+
+#: src/prefs/gpu.js:220
+msgid "Show Activity History Graph"
+msgstr "Afficher le graphique historique de l’activité"
+
+#: src/prefs/gpu.js:223 src/prefs/gpu.js:245
+msgid "<b>Total usage</b> color."
+msgstr "Couleur de l’<b>utilisation totale</b>."
+
+#: src/prefs/gpu.js:227
+msgid "Realtime Activity Bar"
+msgstr "Barre d’activité en temps réel"
+
+#: src/prefs/gpu.js:228
+msgid "Show Activity Bar"
+msgstr "Afficher la barre d’activité"
+
+#: src/prefs/gpu.js:230 src/prefs/gpu.js:252
+msgid "Bar Color"
+msgstr "Couleur de la barre"
+
+#: src/prefs/gpu.js:231 src/prefs/gpu.js:253
+msgid "GPU bar main color."
+msgstr "Couleur principale de la barre du GPU."
+
+#: src/prefs/gpu.js:234 src/prefs/gpu.js:259
+msgid "Memory Percentage"
+msgstr "Pourcentage de mémoire"
+
+#: src/prefs/gpu.js:235
+msgid "Show Memory Percentage"
+msgstr "Afficher le pourcentage de mémoire"
+
+#: src/prefs/gpu.js:238
+msgid "Set 0 to disable. Value is percentage of total GPU Memory usage."
+msgstr "Mettre 0 pour désactiver. La valeur est le pourcentage d’utilisation totale de la mémoire du GPU."
+
+#: src/prefs/gpu.js:241
+msgid "Memory History Graph"
+msgstr "Graphique historique de la mémoire"
+
+#: src/prefs/gpu.js:242
+msgid "Show Memory History Graph"
+msgstr "Afficher le graphique historique de la mémoire"
+
+#: src/prefs/gpu.js:249
+msgid "Realtime Memory Bar"
+msgstr "Barre de mémoire en temps réel"
+
+#: src/prefs/gpu.js:250
+msgid "Show Memory Bar"
+msgstr "Afficher la barre de mémoire"
+
+#: src/prefs/gpu.js:260
+msgid "Memory Value"
+msgstr "Valeur de la mémoire"
+
+#: src/prefs/processors.js:41 src/prefs/processors.js:54
+#: src/prefs/processors.js:67 prefs.js:222
+msgid "Processors"
+msgstr "Processeurs"
+
+#: src/prefs/processors.js:91
+msgid "Cpu Usage"
+msgstr "Utilisation du processeur"
+
+#: src/prefs/processors.js:97
+msgid "Cpu Cores Usage"
+msgstr "Utilisation par cœur"
+
+#: src/prefs/processors.js:108
+msgid "Load Average"
+msgstr "Charge moyenne"
+
+#: src/prefs/processors.js:124
+msgid "Set icon name (ie: 'cpu-symbolic')"
+msgstr "Indiquez le nom de l’icône (ex. : « cpu-symbolic »)"
+
+#: src/prefs/processors.js:137 src/prefs/processors.js:184
+msgid "Percentage"
+msgstr "Pourcentage"
+
+#: src/prefs/processors.js:138
+msgid "Show Percentage"
+msgstr "Afficher le pourcentage"
+
+#: src/prefs/processors.js:139 src/prefs/processors.js:185
+msgid "Single Core Percentage"
+msgstr "Pourcentage par cœur"
+
+#: src/prefs/processors.js:142
+msgid "Set 0 to disable. Value is percentage of total cpu usage."
+msgstr "Mettre 0 pour désactiver. La valeur est le pourcentage d’utilisation totale du processeur."
+
+#: src/prefs/processors.js:145 src/network/networkMenu.js:1243
+msgid "Frequency"
+msgstr "Fréquence"
+
+#: src/prefs/processors.js:146
+msgid "Show Frequency"
+msgstr "Afficher la fréquence"
+
+#: src/prefs/processors.js:147
+msgid "Frequency Max Number of Figures"
+msgstr "Nombre maximal de chiffres de la fréquence"
+
+#: src/prefs/processors.js:149
+msgid "Average"
+msgstr "Moyenne"
+
+#: src/prefs/processors.js:150
+msgid "Max"
+msgstr "Maximum"
+
+#: src/prefs/processors.js:152
+msgid "Frequency Mode"
+msgstr "Mode de fréquence"
+
+#: src/prefs/processors.js:157 src/prefs/processors.js:172
+msgid "<b>Total usage</b> color (<b>User usage</b> when breakdown is enabled)."
+msgstr "Couleur de l’<b>utilisation totale</b> (de l’<b>utilisation utilisateur</b> si le détail est activé)."
+
+#: src/prefs/processors.js:163 src/prefs/processors.js:178
+msgid "<b>System usage</b> color."
+msgstr "Couleur de l’<b>utilisation système</b>."
+
+#: src/prefs/processors.js:169
+msgid "Realtime per-core Bars"
+msgstr "Barres par cœur en temps réel"
+
+#: src/prefs/processors.js:195
+msgid "Realtime Bars Breakdown"
+msgstr "Détail des barres en temps réel"
+
+#: src/prefs/processors.js:197
+msgid "Core Bars Breakdown"
+msgstr "Détail des barres par cœur"
+
+#: src/prefs/processors.js:198
+msgid "Top Processes Single Core"
+msgstr "Principaux processus par cœur"
+
+#: src/prefs/processors.js:201
+msgid "Show GPU info"
+msgstr "Afficher les infos du GPU"
+
+#: src/prefs/processors.js:202
+msgid "Only works if GPU header is disabled."
+msgstr "Ne fonctionne que si l’en-tête du GPU est désactivé."
+
+#: src/sensors/sensorsMenu.js:54
+msgid "No sensor found"
+msgstr "Aucun capteur trouvé"
+
+#: src/sensors/sensorsMenu.js:244
+#, javascript-format
+msgid "%d sensor"
+msgid_plural "%d sensors"
+msgstr[0] "%d capteur"
+msgstr[1] "%d capteurs"
+
+#: src/network/networkMenu.js:79
+msgid "Global Upload:"
+msgstr "Envoi global :"
+
+#: src/network/networkMenu.js:91
+msgid "Global Download:"
+msgstr "Réception globale :"
+
+#: src/network/networkMenu.js:116
+msgid "Upload Activity"
+msgstr "Activité d’envoi"
+
+#: src/network/networkMenu.js:118 src/network/networkMenu.js:140
+#: src/network/networkMenu.js:1152 src/network/networkMenu.js:1176
+#: src/memory/memoryMenu.js:146 src/memory/memoryMenu.js:402
+msgid "Total"
+msgstr "Total"
+
+#: src/network/networkMenu.js:125 src/network/networkMenu.js:147
+#: src/network/networkMenu.js:1159 src/network/networkMenu.js:1183
+msgid "Packets"
+msgstr "Paquets"
+
+#: src/network/networkMenu.js:132 src/network/networkMenu.js:154
+#: src/network/networkMenu.js:1166 src/network/networkMenu.js:1193
+msgid "Errors/Dropped"
+msgstr "Erreurs/Abandonnés"
+
+#: src/network/networkMenu.js:138
+msgid "Download Activity"
+msgstr "Activité de réception"
+
+#: src/network/networkMenu.js:168
+msgid "(click to show)"
+msgstr "(cliquer pour afficher)"
+
+#: src/network/networkMenu.js:425
+msgid "Public IP"
+msgstr "IP publique"
+
+#: src/network/networkMenu.js:435
+msgid "Public IPv4:"
+msgstr "IPv4 publique :"
+
+#: src/network/networkMenu.js:452
+msgid "Public IPv6:"
+msgstr "IPv6 publique :"
+
+#: src/network/networkMenu.js:499
+msgid "Updated a long time ago"
+msgstr "Mis à jour il y a longtemps"
+
+#: src/network/networkMenu.js:501
+msgid "Updated a few seconds ago"
+msgstr "Mis à jour il y a quelques secondes"
+
+#: src/network/networkMenu.js:503
+msgid "Updated less than a minute ago"
+msgstr "Mis à jour il y a moins d’une minute"
+
+#: src/network/networkMenu.js:505
+msgid "Updated about a minute ago"
+msgstr "Mis à jour il y a environ une minute"
+
+#: src/network/networkMenu.js:507
+msgid "Updated about 2 minutes ago"
+msgstr "Mis à jour il y a environ 2 minutes"
+
+#: src/network/networkMenu.js:509
+msgid "Updated about 5 minutes ago"
+msgstr "Mis à jour il y a environ 5 minutes"
+
+#: src/network/networkMenu.js:511
+msgid "Updated more than 5 minutes ago"
+msgstr "Mis à jour il y a plus de 5 minutes"
+
+#: src/network/networkMenu.js:512
+msgid "Click to refresh"
+msgstr "Cliquer pour actualiser"
+
+#: src/network/networkMenu.js:514
+msgid "Refreshing..."
+msgstr "Actualisation…"
+
+#: src/network/networkMenu.js:516
+msgid "Done"
+msgstr "Terminé"
+
+#: src/network/networkMenu.js:520
+msgid "Default Routes"
+msgstr "Routes par défaut"
+
+#: src/network/networkMenu.js:559
+msgid "Route"
+msgstr "Route"
+
+#: src/network/networkMenu.js:565
+msgid "Metric"
+msgstr "Métrique"
+
+#: src/network/networkMenu.js:572
+msgid "Device"
+msgstr "Périphérique"
+
+#: src/network/networkMenu.js:579
+msgid "Gateway"
+msgstr "Passerelle"
+
+#: src/network/networkMenu.js:586 src/storage/storageMenu.js:609
+msgid "Type"
+msgstr "Type"
+
+#: src/network/networkMenu.js:593
+msgid "Destination"
+msgstr "Destination"
+
+#: src/network/networkMenu.js:600
+msgid "Protocol"
+msgstr "Protocole"
+
+#: src/network/networkMenu.js:607 src/network/networkMenu.js:1123
+msgid "Scope"
+msgstr "Portée"
+
+#: src/network/networkMenu.js:614
+msgid "Flags"
+msgstr "Indicateurs"
+
+#: src/network/networkMenu.js:643
+msgid "Interfaces"
+msgstr "Interfaces"
+
+#: src/network/networkMenu.js:646
+msgid "No network interface found"
+msgstr "Aucune interface réseau trouvée"
+
+#: src/network/networkMenu.js:862
+msgctxt "short for upload"
+msgid "U"
+msgstr "E"
+
+#: src/network/networkMenu.js:888
+msgctxt "short for download"
+msgid "D"
+msgstr "R"
+
+#: src/network/networkMenu.js:965 src/storage/storageMenu.js:608
+#: src/gpu/gpuMenuComponent.js:473 src/gpu/gpuMenuComponent.js:1287
+#: src/gpu/gpuMenuComponent.js:1318
+msgid "Name"
+msgstr "Nom"
+
+#: src/network/networkMenu.js:972
+msgid "Alt Names"
+msgstr "Noms alternatifs"
+
+#: src/network/networkMenu.js:981
+msgid "Interface Index"
+msgstr "Index de l’interface"
+
+#: src/network/networkMenu.js:990
+msgid "MAC Address"
+msgstr "Adresse MAC"
+
+#: src/network/networkMenu.js:999 src/storage/storageMenu.js:698
+msgid "Group"
+msgstr "Groupe"
+
+#: src/network/networkMenu.js:1008
+msgid "Speed"
+msgstr "Vitesse"
+
+#: src/network/networkMenu.js:1017
+msgid "Duplex"
+msgstr "Duplex"
+
+#: src/network/networkMenu.js:1026
+msgid "MTU"
+msgstr "MTU"
+
+#: src/network/networkMenu.js:1035
+msgid "Tx Queue Length"
+msgstr "Longueur de la file d’émission"
+
+#: src/network/networkMenu.js:1044
+msgid "Link Type"
+msgstr "Type de lien"
+
+#: src/network/networkMenu.js:1053
+msgid "Operative State"
+msgstr "État opérationnel"
+
+#: src/network/networkMenu.js:1062
+msgid "Qdisc"
+msgstr "Qdisc"
+
+#: src/network/networkMenu.js:1095
+msgid "Family"
+msgstr "Famille"
+
+#: src/network/networkMenu.js:1102
+msgid "Local"
+msgstr "Local"
+
+#: src/network/networkMenu.js:1109
+msgid "Prefix Length"
+msgstr "Longueur du préfixe"
+
+#: src/network/networkMenu.js:1116
+msgid "Broadcast"
+msgstr "Diffusion"
+
+#: src/network/networkMenu.js:1149
+msgid "Upload"
+msgstr "Envoi"
+
+#: src/network/networkMenu.js:1173
+msgid "Download"
+msgstr "Réception"
+
+#: src/network/networkMenu.js:1207
+msgid "IEEE"
+msgstr "IEEE"
+
+#: src/network/networkMenu.js:1219
+msgid "SSID"
+msgstr "SSID"
+
+#: src/network/networkMenu.js:1231 src/storage/storageMenu.js:700
+msgid "Mode"
+msgstr "Mode"
+
+#: src/network/networkMenu.js:1255
+msgid "Access Point"
+msgstr "Point d’accès"
+
+#: src/network/networkMenu.js:1267
+msgid "Bit Rate"
+msgstr "Débit binaire"
+
+#: src/network/networkMenu.js:1279
+msgid "TX Power"
+msgstr "Puissance d’émission"
+
+#: src/network/networkMenu.js:1291
+msgid "Link Quality"
+msgstr "Qualité du lien"
+
+#: src/network/networkMenu.js:1303
+msgid "Signal Level"
+msgstr "Niveau du signal"
+
+#: src/storage/storageMenu.js:69
+msgid "Global Read:"
+msgstr "Lecture globale :"
+
+#: src/storage/storageMenu.js:81
+msgid "Global Write:"
+msgstr "Écriture globale :"
+
+#: src/storage/storageMenu.js:106
+msgid "Total Activity"
+msgstr "Activité totale"
+
+#: src/storage/storageMenu.js:108 src/storage/storageMenu.js:745
+msgid "Read"
+msgstr "Lecture"
+
+#: src/storage/storageMenu.js:115 src/storage/storageMenu.js:752
+msgid "Write"
+msgstr "Écriture"
+
+#: src/storage/storageMenu.js:128 src/storage/storageMenu.js:1215
+msgid "(click to show all system processes)"
+msgstr "(cliquer pour afficher tous les processus du système)"
+
+#: src/storage/storageMenu.js:325
+msgid "No storage device found"
+msgstr "Aucun périphérique de stockage trouvé"
+
+#: src/storage/storageMenu.js:527
+msgctxt "short for read"
+msgid "R"
+msgstr "L"
+
+#: src/storage/storageMenu.js:553
+msgctxt "short for write"
+msgid "W"
+msgstr "É"
+
+#: src/storage/storageMenu.js:603
+msgid "Basic Info"
+msgstr "Infos de base"
+
+#: src/storage/storageMenu.js:610
+msgid "Model"
+msgstr "Modèle"
+
+#: src/storage/storageMenu.js:611 src/gpu/gpuMenuComponent.js:536
+msgid "Vendor"
+msgstr "Fabricant"
+
+#: src/storage/storageMenu.js:612
+msgid "Serial"
+msgstr "Numéro de série"
+
+#: src/storage/storageMenu.js:613
+msgid "Size"
+msgstr "Taille"
+
+#: src/storage/storageMenu.js:614
+msgid "State"
+msgstr "État"
+
+#: src/storage/storageMenu.js:615
+msgid "Subsystems"
+msgstr "Sous-systèmes"
+
+#: src/storage/storageMenu.js:619
+msgid "File System and Mounting Info"
+msgstr "Système de fichiers et montage"
+
+#: src/storage/storageMenu.js:624
+msgid "File System Type"
+msgstr "Type de système de fichiers"
+
+#: src/storage/storageMenu.js:625
+msgid "Label"
+msgstr "Étiquette"
+
+#: src/storage/storageMenu.js:626
+msgid "UUID"
+msgstr "UUID"
+
+#: src/storage/storageMenu.js:627
+msgid "Mount Points"
+msgstr "Points de montage"
+
+#: src/storage/storageMenu.js:628
+msgid "Available Space"
+msgstr "Espace disponible"
+
+#: src/storage/storageMenu.js:629
+msgid "File System Size"
+msgstr "Taille du système de fichiers"
+
+#: src/storage/storageMenu.js:630
+msgid "Used Space"
+msgstr "Espace utilisé"
+
+#: src/storage/storageMenu.js:631
+msgid "Used Space (%)"
+msgstr "Espace utilisé (%)"
+
+#: src/storage/storageMenu.js:632
+msgid "File System Version"
+msgstr "Version du système de fichiers"
+
+#: src/storage/storageMenu.js:633
+msgid "File System Roots"
+msgstr "Racines du système de fichiers"
+
+#: src/storage/storageMenu.js:637
+msgid "Physical and Disk Details"
+msgstr "Détails physiques et du disque"
+
+#: src/storage/storageMenu.js:642
+msgid "Physical Sector Size"
+msgstr "Taille de secteur physique"
+
+#: src/storage/storageMenu.js:643
+msgid "Logical Sector Size"
+msgstr "Taille de secteur logique"
+
+#: src/storage/storageMenu.js:644
+msgid "Minimum IO Size"
+msgstr "Taille d’E/S minimale"
+
+#: src/storage/storageMenu.js:645
+msgid "Optimal IO Size"
+msgstr "Taille d’E/S optimale"
+
+#: src/storage/storageMenu.js:646
+msgid "Rotational"
+msgstr "Rotatif"
+
+#: src/storage/storageMenu.js:647
+msgid "Request Size"
+msgstr "Taille de requête"
+
+#: src/storage/storageMenu.js:648
+msgid "Alignment Offset"
+msgstr "Décalage d’alignement"
+
+#: src/storage/storageMenu.js:649
+msgid "Discard Alignment"
+msgstr "Alignement des suppressions"
+
+#: src/storage/storageMenu.js:650
+msgid "Discard Granularity"
+msgstr "Granularité des suppressions"
+
+#: src/storage/storageMenu.js:651
+msgid "Discard Max Size"
+msgstr "Taille maximale des suppressions"
+
+#: src/storage/storageMenu.js:652
+msgid "Discard Zeroes Data"
+msgstr "Suppression mettant à zéro les données"
+
+#: src/storage/storageMenu.js:656
+msgid "Partition Info"
+msgstr "Infos de partition"
+
+#: src/storage/storageMenu.js:661
+msgid "Partition Type"
+msgstr "Type de partition"
+
+#: src/storage/storageMenu.js:662
+msgid "Partition Label"
+msgstr "Étiquette de partition"
+
+#: src/storage/storageMenu.js:663
+msgid "Partition UUID"
+msgstr "UUID de partition"
+
+#: src/storage/storageMenu.js:664
+msgid "Partition Number"
+msgstr "Numéro de partition"
+
+#: src/storage/storageMenu.js:665
+msgid "Partition Table Type"
+msgstr "Type de table de partitions"
+
+#: src/storage/storageMenu.js:666
+msgid "Partition Table UUID"
+msgstr "UUID de la table de partitions"
+
+#: src/storage/storageMenu.js:670
+msgid "Performance and Settings"
+msgstr "Performances et réglages"
+
+#: src/storage/storageMenu.js:675
+msgid "Read Ahead"
+msgstr "Lecture anticipée"
+
+#: src/storage/storageMenu.js:676
+msgid "Scheduler"
+msgstr "Ordonnanceur"
+
+#: src/storage/storageMenu.js:677
+msgid "Direct Access"
+msgstr "Accès direct"
+
+#: src/storage/storageMenu.js:678
+msgid "Multiqueue"
+msgstr "Multifile"
+
+#: src/storage/storageMenu.js:682
+msgid "Advanced Identifiers and States"
+msgstr "Identifiants et états avancés"
+
+#: src/storage/storageMenu.js:687
+msgid "ID Link"
+msgstr "Lien d’ID"
+
+#: src/storage/storageMenu.js:688
+msgid "ID"
+msgstr "ID"
+
+#: src/storage/storageMenu.js:689
+msgid "Major:Minor"
+msgstr "Majeur:Mineur"
+
+#: src/storage/storageMenu.js:690
+msgid "HCTL"
+msgstr "HCTL"
+
+#: src/storage/storageMenu.js:691
+msgid "Kernel Name"
+msgstr "Nom du noyau"
+
+#: src/storage/storageMenu.js:692
+msgid "Path"
+msgstr "Chemin"
+
+#: src/storage/storageMenu.js:693
+msgid "Revision"
+msgstr "Révision"
+
+#: src/storage/storageMenu.js:694
+msgid "World Wide Name"
+msgstr "World Wide Name"
+
+#: src/storage/storageMenu.js:695
+msgid "Transport"
+msgstr "Transport"
+
+#: src/storage/storageMenu.js:696
+msgid "Hotplug"
+msgstr "Branchement à chaud"
+
+#: src/storage/storageMenu.js:697
+msgid "Random"
+msgstr "Aléatoire"
+
+#: src/storage/storageMenu.js:699
+msgid "Owner"
+msgstr "Propriétaire"
+
+#: src/storage/storageMenu.js:701
+msgid "Read Only"
+msgstr "Lecture seule"
+
+#: src/storage/storageMenu.js:702
+msgid "Removable"
+msgstr "Amovible"
+
+#: src/storage/storageMenu.js:703
+msgid "Write Same"
+msgstr "Écriture identique"
+
+#: src/storage/storageMenu.js:704
+msgid "Zoned"
+msgstr "Zoné"
+
+#: src/storage/storageMenu.js:705
+msgid "Zone Size"
+msgstr "Taille de zone"
+
+#: src/storage/storageMenu.js:706
+msgid "Zone Write Granularity"
+msgstr "Granularité d’écriture de zone"
+
+#: src/storage/storageMenu.js:707
+msgid "Zone Append"
+msgstr "Ajout de zone"
+
+#: src/storage/storageMenu.js:708
+msgid "Zone Number"
+msgstr "Numéro de zone"
+
+#: src/storage/storageMenu.js:709
+msgid "Zone Open Max"
+msgstr "Maximum de zones ouvertes"
+
+#: src/storage/storageMenu.js:710
+msgid "Zone Active Max"
+msgstr "Maximum de zones actives"
+
+#: src/storage/storageMenu.js:743
+msgid "Total Device Activity"
+msgstr "Activité totale du périphérique"
+
+#: src/storage/storageMenu.js:800
+msgid "Disk"
+msgstr "Disque"
+
+#: src/storage/storageMenu.js:1151
+msgid "Yes"
+msgstr "Oui"
+
+#: src/storage/storageMenu.js:1151
+msgid "No"
+msgstr "Non"
+
+#: src/storage/storageMenu.js:1205
+msgid "(showing all system processes)"
+msgstr "(tous les processus du système sont affichés)"
+
+#: src/memory/memoryMenu.js:63
+msgid "Allocated:"
+msgstr "Allouée :"
+
+#: src/memory/memoryMenu.js:75 src/memory/memoryMenu.js:361
+#: src/gpu/gpuMenuComponent.js:284 src/gpu/gpuMenuComponent.js:1213
+msgid "Used:"
+msgstr "Utilisée :"
+
+#: src/memory/memoryMenu.js:87
+msgid "Free:"
+msgstr "Libre :"
+
+#: src/memory/memoryMenu.js:144
+msgid "Memory Usage Raw Info"
+msgstr "Détail brut de l’utilisation de la mémoire"
+
+#: src/memory/memoryMenu.js:156
+msgid "Allocated"
+msgstr "Allouée"
+
+#: src/memory/memoryMenu.js:169 src/memory/memoryMenu.js:412
+msgid "Used"
+msgstr "Utilisée"
+
+#: src/memory/memoryMenu.js:179 src/memory/memoryMenu.js:422
+msgid "Free"
+msgstr "Libre"
+
+#: src/memory/memoryMenu.js:189
+msgid "Available"
+msgstr "Disponible"
+
+#: src/memory/memoryMenu.js:202
+msgid "Allocatable"
+msgstr "Allouable"
+
+#: src/memory/memoryMenu.js:228
+msgid "Buffers"
+msgstr "Tampons"
+
+#: src/memory/memoryMenu.js:238 src/memory/memoryMenu.js:432
+msgid "Cached"
+msgstr "En cache"
+
+#: src/memory/memoryMenu.js:400
+msgid "Swap Info"
+msgstr "Infos du swap"
+
+#: src/memory/memoryMenu.js:442
+msgid "Zswap"
+msgstr "Zswap"
+
+#: src/memory/memoryMenu.js:452
+msgid "Zswapped"
+msgstr "Zswappé"
+
+#: src/memory/memoryMenu.js:461
+msgid "Swap Devices"
+msgstr "Périphériques de swap"
+
+#: src/gpu/gpuMenuComponent.js:73 src/gpu/gpuMenuComponent.js:103
+msgid "No GPU found"
+msgstr "Aucun GPU trouvé"
+
+#: src/gpu/gpuMenuComponent.js:78
+msgid "GPUs"
+msgstr "GPU"
+
+#: src/gpu/gpuMenuComponent.js:162
+msgid "No Connected Display"
+msgstr "Aucun écran connecté"
+
+#: src/gpu/gpuMenuComponent.js:190 src/gpu/gpuMenuComponent.js:1121
+msgid "Activity"
+msgstr "Activité"
+
+#: src/gpu/gpuMenuComponent.js:240 src/gpu/gpuMenuComponent.js:1172
+msgid "VRAM"
+msgstr "VRAM"
+
+#: src/gpu/gpuMenuComponent.js:466
+msgid "GPU info"
+msgstr "Infos du GPU"
+
+#: src/gpu/gpuMenuComponent.js:503
+msgid "Subsystem"
+msgstr "Sous-système"
+
+#: src/gpu/gpuMenuComponent.js:544
+msgid "Vendor ID"
+msgstr "ID du fabricant"
+
+#: src/gpu/gpuMenuComponent.js:553
+msgid "Product ID"
+msgstr "ID du produit"
+
+#: src/gpu/gpuMenuComponent.js:561
+msgid "PCI"
+msgstr "PCI"
+
+#: src/gpu/gpuMenuComponent.js:573
+msgid "Drivers"
+msgstr "Pilotes"
+
+#: src/gpu/gpuMenuComponent.js:582
+msgid "Modules"
+msgstr "Modules"
+
+#: src/gpu/gpuMenuComponent.js:646
+msgid "Displays"
+msgstr "Écrans"
+
+#: src/gpu/gpuMenuComponent.js:648
+msgid "No displays found"
+msgstr "Aucun écran trouvé"
+
+#: src/gpu/gpuMenuComponent.js:681
+msgid "Status"
+msgstr "Statut"
+
+#: src/gpu/gpuMenuComponent.js:693
+msgid "Product Code"
+msgstr "Code produit"
+
+#: src/gpu/gpuMenuComponent.js:705
+msgid "Serial Number"
+msgstr "Numéro de série"
+
+#: src/gpu/gpuMenuComponent.js:717
+msgid "Manufacturer Date"
+msgstr "Date de fabrication"
+
+#: src/gpu/gpuMenuComponent.js:729
+msgid "EDID Version"
+msgstr "Version EDID"
+
+#: src/gpu/gpuMenuComponent.js:741
+msgid "Display Size"
+msgstr "Taille de l’écran"
+
+#: src/gpu/gpuMenuComponent.js:753 src/gpu/gpuMenuComponent.js:979
+msgid "Native Resolution"
+msgstr "Résolution native"
+
+#: src/gpu/gpuMenuComponent.js:765 src/gpu/gpuMenuComponent.js:998
+msgid "Refresh Rate"
+msgstr "Taux de rafraîchissement"
+
+#: src/gpu/gpuMenuComponent.js:777
+msgid "Display Gamma"
+msgstr "Gamma de l’écran"
+
+#: src/gpu/gpuMenuComponent.js:789
+msgid "Display Type"
+msgstr "Type d’écran"
+
+#: src/gpu/gpuMenuComponent.js:801
+msgid "Capabilities"
+msgstr "Capacités"
+
+#: src/gpu/gpuMenuComponent.js:880
+msgid "Enabled"
+msgstr "Activé"
+
+#: src/gpu/gpuMenuComponent.js:883
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: src/gpu/gpuMenuComponent.js:976
+msgid "Native Resolutions"
+msgstr "Résolutions natives"
+
+#: src/gpu/gpuMenuComponent.js:995
+msgid "Refresh Rates"
+msgstr "Taux de rafraîchissement"
+
+#: src/gpu/gpuMenuComponent.js:1023
+msgid "RGB 4:4:4"
+msgstr "RGB 4:4:4"
+
+#: src/gpu/gpuMenuComponent.js:1027
+msgid "RGB 4:4:4 + YCrCb 4:4:4"
+msgstr "RGB 4:4:4 + YCrCb 4:4:4"
+
+#: src/gpu/gpuMenuComponent.js:1031
+msgid "RGB 4:4:4 + YCrCb 4:2:2"
+msgstr "RGB 4:4:4 + YCrCb 4:2:2"
+
+#: src/gpu/gpuMenuComponent.js:1034
+msgid "RGB 4:4:4 + YCrCb 4:4:4 + YCrCb 4:2:2"
+msgstr "RGB 4:4:4 + YCrCb 4:4:4 + YCrCb 4:2:2"
+
+#: src/gpu/gpuMenuComponent.js:1042
+msgid "Monochrome or Grayscale"
+msgstr "Monochrome ou niveaux de gris"
+
+#: src/gpu/gpuMenuComponent.js:1045
+msgid "RGB color"
+msgstr "Couleur RVB"
+
+#: src/gpu/gpuMenuComponent.js:1048
+msgid "Non-RGB color"
+msgstr "Couleur non RVB"
+
+#: src/gpu/gpuMenuComponent.js:1063
+msgid "Digital Input"
+msgstr "Entrée numérique"
+
+#: src/gpu/gpuMenuComponent.js:1065
+msgid "VESA DFP"
+msgstr "VESA DFP"
+
+#: src/gpu/gpuMenuComponent.js:1070
+msgid "White Sync Levels: "
+msgstr "Niveaux de synchro du blanc : "
+
+#: src/gpu/gpuMenuComponent.js:1073
+msgid "Blank to Black"
+msgstr "Suppression du noir"
+
+#: src/gpu/gpuMenuComponent.js:1076
+msgid "Separate Sync"
+msgstr "Synchro séparée"
+
+#: src/gpu/gpuMenuComponent.js:1079
+msgid "Composite Sync"
+msgstr "Synchro composite"
+
+#: src/gpu/gpuMenuComponent.js:1082
+msgid "Sync on Green"
+msgstr "Synchro sur le vert"
+
+#: src/gpu/gpuMenuComponent.js:1085
+msgid "VSync Serrated"
+msgstr "VSync dentelée"
+
+#: src/gpu/gpuMenuComponent.js:1089
+msgid "DPMS Standby"
+msgstr "DPMS veille"
+
+#: src/gpu/gpuMenuComponent.js:1092
+msgid "DPMS Suspend"
+msgstr "DPMS suspension"
+
+#: src/gpu/gpuMenuComponent.js:1095
+msgid "DPMS Active Off"
+msgstr "DPMS actif éteint"
+
+#: src/gpu/gpuMenuComponent.js:1098
+msgid "Standard sRGB"
+msgstr "sRGB standard"
+
+#: src/gpu/gpuMenuComponent.js:1101
+msgid "Preferred Timing"
+msgstr "Timing préféré"
+
+#: src/gpu/gpuMenuComponent.js:1104
+msgid "GTF Supported"
+msgstr "GTF pris en charge"
+
+#: src/gpu/gpuMenuComponent.js:1599
+#, javascript-format
+msgid "%d/%d Displays Connected"
+msgstr "%d/%d écrans connectés"
+
+#: prefs.js:172
+msgid "Overview"
+msgstr "Vue d’ensemble"
