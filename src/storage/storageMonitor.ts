@@ -1142,16 +1142,16 @@ export default class StorageMonitor extends Monitor {
 
                 if(json.blockdevices && json.blockdevices.length > 0) {
                     for(const device of json.blockdevices) {
-                        const id = device.id;
+                        const id = Utils.getBlockDeviceId(device);
                         const deviceInfo: BlockDeviceData = blockToInfo(device);
-                        map.set(id, deviceInfo);
+                        if(id) map.set(id, deviceInfo);
 
                         if(device.children && device.children.length > 0) {
                             for(const child of device.children) {
-                                const childID = child.id;
+                                const childID = Utils.getBlockDeviceId(child);
                                 const childInfo: BlockDeviceData = blockToInfo(child);
                                 childInfo.parent = deviceInfo;
-                                map.set(childID, childInfo);
+                                if(childID) map.set(childID, childInfo);
                             }
                         }
                     }

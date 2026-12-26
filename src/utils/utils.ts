@@ -1997,6 +1997,21 @@ export default class Utils {
         });
     }
 
+    /**
+     * Key of an lsblk device. Some devices, such as virtio disks without a serial, have no ID:
+     * they get their path, since a UUID can be shared by the members of a multi-device filesystem.
+     * RAM and loop devices have no ID either and return null: they are not storage of their own.
+     */
+    static getBlockDeviceId(device: {
+        id?: string | null;
+        name?: string | null;
+        path?: string | null;
+    }): string | null {
+        if(device.id) return device.id;
+        if(device.name && /^(z?ram|loop)\d+$/.test(device.name)) return null;
+        return device.path || device.name || null;
+    }
+
     static async listDisksAsync(
         task?: CancellableTaskManager<boolean>
     ): Promise<Map<string, DiskInfo>> {
@@ -2020,7 +2035,8 @@ export default class Utils {
                     ) {
                         for(const child of device.children) findDevice(child);
                     } else {
-                        disks.set(device.id, device);
+                        const id = Utils.getBlockDeviceId(device);
+                        if(id) disks.set(id, device);
                     }
                 };
 
@@ -2554,7 +2570,7 @@ export default class Utils {
         devices: Map<string, BlockDevice>,
         parent: BlockDevice | null = null
     ) {
-        const id = device.id;
+        const id = Utils.getBlockDeviceId(device);
         if(!id) return;
 
         if(devices.has(id)) {
