@@ -155,6 +155,7 @@ export default class Utils {
             'memory graph',
             'memory percentage',
             'memory value',
+            'temp graph',
         ],
         memory: ['icon', 'bar', 'graph', 'percentage', 'value', 'free'],
         storage: ['icon', 'bar', 'percentage', 'value', 'free', 'IO bar', 'IO graph', 'IO speed'],

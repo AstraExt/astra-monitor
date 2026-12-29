@@ -436,6 +436,12 @@ export default class Gpu {
             'gpu-header-memory-bar',
             memoryBarsSection
         );
+        const tempSection = PrefsUtils.addExpanderRow({ title: _('Temperature') }, group, 'gpu');
+        PrefsUtils.addSwitchRow(
+            { title: _('Show Temperature History Graph'), tabs: 1 },
+            'gpu-header-temp-graph',
+            tempSection
+        );
         PrefsUtils.addColorRow(
             {
                 title: _('Bar Color'),

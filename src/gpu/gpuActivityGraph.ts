@@ -158,7 +158,11 @@ export default GObject.registerClass(
                     const gpuData = node.get(mainPci);
                     if(!gpuData || !gpuData.activity || Number.isNaN(gpuData.activity.GFX))
                         return 0;
-                    return (gpuData.activity.GFX ?? 0) / 100.0;
+                    const pct = gpuData.activity.GFX ?? 0;
+                    const v = pct / 100.0;
+                    // Local: keep small non-zero activity visible (>= ~2px).
+                    if(pct > 0 && v < 0.12) return 0.12;
+                    return v;
                 };
                 this.drawGraph(ctx, this.history, totalFunc, baseX, 0, height, pointSpacing);
             }

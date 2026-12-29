@@ -62,7 +62,10 @@ export default GObject.registerClass(
 
             const values = [];
             for(let i = 0; i < usage.length; i++) {
-                values.push([{ color: 0, value: usage[i].percent / 100 }]);
+                let v = usage[i].percent / 100;
+                // Local: keep small non-zero desktop activity (1-5%) visible (>= ~2px).
+                if(usage[i].percent > 0 && v < 0.12) v = 0.12;
+                values.push([{ color: 0, value: v }]);
             }
             this.updateBars(values);
         }
