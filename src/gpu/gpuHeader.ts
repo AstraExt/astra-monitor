@@ -32,9 +32,11 @@ import Utils from '../utils/utils.js';
 import AnimationUtils from '../utils/animationUtils.js';
 import GpuMenu from './gpuMenu.js';
 import GpuActivityGraph from './gpuActivityGraph.js';
+import GpuTempGraph, { getGpuTemperature } from './gpuTempGraph.js';
 import GpuMemoryGraph from './gpuMemoryGraph.js';
 import GpuActivityBars from './gpuActivityBars.js';
 import GpuMemoryBars from './gpuMemoryBars.js';
+import * as DualAuto from './gpuDualAuto.js';
 import MenuBase from '../menu.js';
 import { GenericGpuInfo } from './gpuMonitor.js';
 
@@ -56,6 +58,7 @@ export default GObject.registerClass(
         protected memoryGraph!: InstanceType<typeof GpuMemoryGraph>;
         protected memoryPercentage!: St.Label;
         protected memoryValue!: St.Label;
+        protected tempGraph!: InstanceType<typeof GpuTempGraph>;
 
         protected tooltipMenu!: TooltipMenu;
         protected tooltipItem!: TooltipItem;
@@ -71,6 +74,7 @@ export default GObject.registerClass(
             this.buildMemoryGraph();
             this.buildMemoryPercentage();
             this.buildMemoryValue();
+            this.buildTempGraph();
 
             this.addOrReorderIndicators();
 
@@ -118,6 +122,9 @@ export default GObject.registerClass(
                         break;
                     case 'memory value':
                         widget = this.memoryValue;
+                        break;
+                    case 'temp graph':
+                        widget = this.tempGraph;
                         break;
                 }
 
@@ -274,18 +281,10 @@ export default GObject.registerClass(
             if(!this.visible) return;
             if(!Config.get_boolean('gpu-header-activity-bar')) return;
 
-            const mainGpu = Utils.gpuMonitor.getMainGpu();
-            if(!mainGpu) return;
-
-            if(!data) return;
-
-            const mainPci = `${mainGpu.domain}:${mainGpu.bus}.${mainGpu.slot}`;
-            const gpuData = data.get(mainPci);
-            if(!gpuData) return;
-
-            if(!gpuData.activity || gpuData.activity.GFX === undefined)
-                this.activityBar.setUsage([]);
-            else this.activityBar.setUsage([{ percent: gpuData.activity.GFX }]);
+            DualAuto.rememberGpuData(data);
+            const pick = DualAuto.pickActivitySource();
+            if(pick.activity == null) this.activityBar.setUsage([]);
+            else this.activityBar.setUsage([{ percent: pick.activity }]);
         }
 
         buildActivityGraph() {
@@ -324,6 +323,32 @@ export default GObject.registerClass(
         updateActivityGraph() {
             if(!this.visible) return;
             if(!Config.get_boolean('gpu-header-activity-graph')) return;
+            const mainGpu = Utils.gpuMonitor.getMainGpu();
+            if(!mainGpu) return;
+            const mainPci = Utils.getPCI(mainGpu);
+            const usage = DualAuto.buildAutoActivityHistory(
+                Utils.gpuMonitor.getUsageHistory('gpu'),
+                mainPci
+            );
+            this.activityGraph.setUsageHistory(usage);
+        }
+
+        buildTempGraph() {
+            let graphWidth = Config.get_int('gpu-header-activity-graph-width');
+            graphWidth = Math.max(10, Math.min(500, graphWidth));
+            this.tempGraph = new GpuTempGraph({ width: graphWidth, mini: true });
+            Config.bind('gpu-header-temp-graph', this.tempGraph, 'visible', Gio.SettingsBindFlags.GET);
+            Config.connect(this.tempGraph, 'changed::gpu-header-activity-graph-width', () => {
+                let w = Config.get_int('gpu-header-activity-graph-width');
+                w = Math.max(10, Math.min(500, w));
+                this.tempGraph.setWidth(w);
+            });
+            Utils.gpuMonitor.listen(this.tempGraph, 'gpuUpdate', this.updateTempGraph.bind(this));
+        }
+
+        updateTempGraph() {
+            if(!this.visible) return;
+            if(!Config.get_boolean('gpu-header-temp-graph')) return;
             let usage: Map<string, GenericGpuInfo>[] = Utils.gpuMonitor.getUsageHistory('gpu');
 
             const mainGpu = Utils.gpuMonitor.getMainGpu();
@@ -333,7 +358,7 @@ export default GObject.registerClass(
                 usage = usage.filter(node => node.has(mainPci));
             }
 
-            this.activityGraph.setUsageHistory(usage);
+            this.tempGraph.setUsageHistory(usage);
         }
 
         buildActivityPercentage() {
@@ -410,16 +435,10 @@ export default GObject.registerClass(
             if(!this.visible) return;
             if(!Config.get_boolean('gpu-header-memory-bar')) return;
 
-            const mainGpu = Utils.gpuMonitor.getMainGpu();
-            if(!mainGpu) return;
-
-            if(!data) return;
-
-            const gpuData = data.get(Utils.getPCI(mainGpu));
-            if(!gpuData) return;
-
-            if(!gpuData.vram || gpuData.vram.percent === undefined) this.memoryBar.setUsage([]);
-            else this.memoryBar.setUsage([{ percent: gpuData.vram.percent }]);
+            DualAuto.rememberGpuData(data);
+            const third = DualAuto.pickThirdBar();
+            if(third.percent == null) this.memoryBar.setUsage([]);
+            else this.memoryBar.setUsage([{ percent: third.percent }]);
         }
 
         buildMemoryGraph() {
@@ -598,6 +617,58 @@ export default GObject.registerClass(
                     if(vram) values.push(vram);
 
                     if(values.length === 0) values.push('-');
+                    try {
+                        const t = getGpuTemperature(gpuData);
+                        if(t) values.push('Temp: ' + Math.round(t.value) + t.unit);
+                    } catch(_e) {}
+                    try {
+                        DualAuto.rememberGpuData(data);
+                        const intel = DualAuto.latestIntel();
+                        const nvidia = DualAuto.latestNvidia();
+                        const pick = DualAuto.pickActivitySource();
+                        const parts: string[] = [];
+                        const pct = (v: number | null) => (v != null ? Math.round(v) + '%' : '-');
+                        const t = getGpuTemperature(nvidia) || getGpuTemperature(intel);
+                        if(pick.source === 'intel') {
+                            parts.push('Activity: Intel ' + pct(DualAuto.activityOf(intel)));
+                            if(DualAuto.clockOf(intel) != null)
+                                parts.push(
+                                    'Clock: ' +
+                                        Math.round(DualAuto.clockOf(intel)!) +
+                                        (DualAuto.clockMaxOf(intel) != null
+                                            ? '/' + Math.round(DualAuto.clockMaxOf(intel)!)
+                                            : '') +
+                                        ' MHz'
+                                );
+                            if(t) parts.push('Temp: ' + Math.round(t.value) + t.unit);
+                            if(nvidia) {
+                                let s = 'NVIDIA: ' + pct(DualAuto.activityOf(nvidia));
+                                if(DualAuto.vramUsedOf(nvidia) != null)
+                                    s +=
+                                        ' (' +
+                                        DualAuto.formatGB(DualAuto.vramUsedOf(nvidia)) +
+                                        (DualAuto.vramTotalOf(nvidia) != null
+                                            ? '/' + DualAuto.formatGB(DualAuto.vramTotalOf(nvidia))
+                                            : '') +
+                                        ')';
+                                parts.push(s);
+                            }
+                        } else {
+                            parts.push('Activity: NVIDIA ' + pct(DualAuto.activityOf(nvidia)));
+                            if(nvidia && DualAuto.vramUsedOf(nvidia) != null)
+                                parts.push(
+                                    'VRAM: ' +
+                                        DualAuto.formatGB(DualAuto.vramUsedOf(nvidia)) +
+                                        (DualAuto.vramTotalOf(nvidia) != null
+                                            ? '/' + DualAuto.formatGB(DualAuto.vramTotalOf(nvidia))
+                                            : '')
+                                );
+                            if(t) parts.push('Temp: ' + Math.round(t.value) + t.unit);
+                            if(intel) parts.push('Intel: ' + pct(DualAuto.activityOf(intel)));
+                        }
+                        if(parts.length) values.length = 0;
+                        values.push(...parts);
+                    } catch(_e) {}
 
                     this.tooltipItem.label.text = values.join(' | ');
                     const width = this.tooltipItem.get_preferred_width(-1)[1] + 30;
@@ -622,6 +693,7 @@ export default GObject.registerClass(
         override destroy() {
             Config.clear(this);
             Utils.gpuMonitor.unlisten(this);
+            if(this.tempGraph) Utils.gpuMonitor.unlisten(this.tempGraph);
             Utils.gpuMonitor.unlisten(this.activityBar);
             Utils.gpuMonitor.unlisten(this.activityGraph);
             Utils.gpuMonitor.unlisten(this.activityPercentage);

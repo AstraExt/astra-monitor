@@ -1338,5 +1338,15 @@
       <description>Set the height of the headers</description>
       <range min="0" max="80"/>
     </key>
+    <key name="battery-health-header-show" type="b">
+      <default>true</default>
+      <summary>Battery Health Header</summary>
+      <description>Show battery health (full capacity / design capacity) as a bar in the top bar, beside Processor</description>
+    </key>
+    <key name="gpu-header-temp-graph" type="b">
+      <default>true</default>
+      <summary>GPU Temperature History Graph</summary>
+      <description>Show the GPU temperature history graph in the GPU header</description>
+    </key>
   </schema>
 </schemalist>

@@ -339,6 +339,18 @@ export default class Visualization {
         Utils.getMonitorsOrder();
         PrefsUtils.addOrderingRows('monitors-order', group, -1);
         visualizationPage.add(group);
+        group = new Adw.PreferencesGroup({ title: _('Battery Health') });
+        PrefsUtils.addSwitchRow(
+            {
+                title: _('Show Battery Health'),
+                subtitle: _(
+                    'Battery health bar (full capacity / design capacity) in the top bar, beside Processor. Hover for details.'
+                ),
+            },
+            'battery-health-header-show',
+            group
+        );
+        visualizationPage.add(group);
         return visualizationPage;
     }
 

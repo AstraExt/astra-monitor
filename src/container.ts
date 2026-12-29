@@ -35,6 +35,7 @@ import MemoryHeader from './memory/memoryHeader.js';
 import StorageHeader from './storage/storageHeader.js';
 import NetworkHeader from './network/networkHeader.js';
 import SensorsHeader from './sensors/sensorsHeader.js';
+import BatteryHealthHeader from './battery/batteryHealthHeader.js';
 import MenuBase from './menu.js';
 
 type Widget =
@@ -44,6 +45,7 @@ type Widget =
     | InstanceType<typeof StorageHeader>
     | InstanceType<typeof NetworkHeader>
     | InstanceType<typeof SensorsHeader>
+    | InstanceType<typeof BatteryHealthHeader>
     | InstanceType<typeof CompactHeader>;
 
 export default GObject.registerClass(
@@ -132,6 +134,7 @@ export default GObject.registerClass(
                 this.box.insert_child_at_index(header, position++);
             }
 
+            this.placeBatteryHealthHeader();
             if(Config.get_string('panel-box') !== 'left') {
                 this.box.remove_child(this.compactHeader);
                 this.box.insert_child_at_index(this.compactHeader, position++);
@@ -182,7 +185,25 @@ export default GObject.registerClass(
                 }
             }
 
+            // Local addition: Battery Health header, placed right beside Processor.
+            const batteryHealthHeader = new BatteryHealthHeader();
+            this.addHeaders('battery', batteryHealthHeader);
+            const batteryMenu = batteryHealthHeader.getMenu();
+            if(batteryMenu) (Main.panel as any).menuManager.addMenu(batteryMenu);
+            this.placeBatteryHealthHeader();
+
             if(Config.get_string('panel-box') !== 'left') this.addCompactHeader();
+        }
+
+        placeBatteryHealthHeader() {
+            const battery = this.headers?.get('battery');
+            if(!battery || !battery.get_parent()) return;
+            const processor = this.headers.get('processor');
+            this.box.remove_child(battery);
+            let index = 0;
+            if(processor && processor.get_parent() === this.box)
+                index = this.box.get_children().indexOf(processor) + 1;
+            this.box.insert_child_at_index(battery, index);
         }
 
         addCompactHeader() {
