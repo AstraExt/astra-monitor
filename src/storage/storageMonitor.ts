@@ -1146,14 +1146,17 @@ export default class StorageMonitor extends Monitor {
                         const deviceInfo: BlockDeviceData = blockToInfo(device);
                         map.set(id, deviceInfo);
 
-                        if(device.children && device.children.length > 0) {
-                            for(const child of device.children) {
-                                const childID = child.id;
+                        // Walk every level (disk -> partition -> crypt/lvm/...), since the
+                        // devices listed in the menu are the leaves of this tree.
+                        const addDescendants = (node: any) => {
+                            for(const child of node.children ?? []) {
                                 const childInfo: BlockDeviceData = blockToInfo(child);
                                 childInfo.parent = deviceInfo;
-                                map.set(childID, childInfo);
+                                map.set(child.id, childInfo);
+                                addDescendants(child);
                             }
-                        }
+                        };
+                        addDescendants(device);
                     }
                 }
 
